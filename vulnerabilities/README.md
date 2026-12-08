@@ -1,5 +1,72 @@
-# Vulnerabilities
+# Vulnerabilities in Indian central legislation
 
-[global-law: vulnerabilities/](https://github.com/lexifina/global-law/tree/main/vulnerabilities) · [serbia-law: vulnerabilities/](https://github.com/lexifina/serbia-law/tree/main/vulnerabilities)
+A reference audit of the 455 Act folders at [`758a0a0`](https://github.com/lexifina/india-law/commit/758a0a03fcbecc8579e061fd4681f2662a2c9506) surfaced **six drafting defects** that held up against official sources. A neighbouring reference examined during review brought the total to **seven across five Acts**. The findings describe the published text and the legal provisions that limit its practical effects. Sources were checked through 8 December 2026.
 
-TODO. global-law's detectors have not been run on this repository yet. When they are, this folder will list the possible drafting mistakes they find, each checked by hand.
+## Findings
+
+### Delhi Municipal Corporation Act, 1957, section 170(a)
+
+**A1 · Stale references in the property-tax appeal clock.** Section 170(a) starts a 30-day period for a property-tax appeal under section 169 from either authentication of the assessment list under section 124 or final amendment of the list under section 126. Delhi Act 6 of 2003 replaced section 124 with a provision for maintaining and amending a Municipal Assessment Book and omitted section 126, effective 1 August 2003. The 2026 India Code consolidation still prints both starting events in section 170(a). [India Code, sections 123C–126](https://indiacode.gov.in/server/api/core/bitstreams/c10ec083-22d2-4849-93ef-47fede31d691/content#page=81) · [Sections 169–170](https://indiacode.gov.in/server/api/core/bitstreams/c10ec083-22d2-4849-93ef-47fede31d691/content#page=92) · [Delhi Act 6 of 2003, sections 14 and 16](https://prsindia.org/files/bills_acts/acts_states/delhi/2003/2003Delhi6.pdf#page=10)
+
+Section 124(2) supplies a comparable event for amendments of the new assessment book. Section 170(a) also allows the tribunal to admit a late appeal for sufficient cause, and section 123C(6)–(7) supplies a separate 45-day appeal for specified revisions of annual value. Section 116G and *MCD v. Mehrasons Jewellers* address unfinished assessments under the pre-2003 regime. The remaining problem is that the property-tax limb of section 170(a) gives no express starting event keyed to the new assessment procedure. [India Code, sections 123C–124](https://indiacode.gov.in/server/api/core/bitstreams/c10ec083-22d2-4849-93ef-47fede31d691/content#page=81) · [Supreme Court, paragraphs 22–24](https://api.sci.gov.in/jonew/judis/42838.pdf#page=34)
+
+### Insolvency and Bankruptcy Code, 2016, section 240(2)(zzj)
+
+**A3 · Reference to a clause never enacted.** The list of regulation-making matters points to section 208(2)(f) for how insolvency professionals perform their functions. Section 208(2) ends at (e), which expressly addresses the manner and conditions of their work. The 2026 amending Act provides for changes to section 208(1) and other parts of section 240. Sections 208(2)(e) and 240(1) still supply authority for regulations. The Board's professional regulations invoke section 208 alongside sections 196, 207 and 240. [Original Gazette, section 208](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=85) · [Section 240](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=96) · [2026 amending Act, section 60](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=29) · [Section 70](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=33) · [Board regulations, preamble](https://ibbi.gov.in/uploads/legalframwork/c717b4646fb873cc0dce119420896355.pdf#page=1)
+
+### Insolvency and Bankruptcy Code, 2016, section 240(2)(zzg)
+
+**The curriculum reference identifies the wrong clause.** Section 240(2)(zzg) cites clause (l) of section 196 for the examination curriculum. Section 196(1)(l) concerns Board committees and section 196(2)(l) concerns enrolment in a professional agency. Section 196(1)(e) expressly gives the Board authority to set the minimum examination curriculum. This was found while reading section 240 alongside the detector flags. Shefali Malhotra and Rajeswari Sengupta documented both this and the (zzj) error in 2016. [Original Gazette, section 196](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=80) · [Section 240](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=96) · [Prior report](https://blog.theleapjournal.org/2016/11/drafting-hall-of-shame-2-mistakes-in.html)
+
+### Insolvency and Bankruptcy Code, 2016, section 240(2)(zzzb)
+
+**A missing subsection later acquired a different meaning.** The restitution regulation entry cites section 220(7), which was absent from the 2016 Act. Section 220(6)(a)–(c) expressly covers restitution procedure, time limits and payment. On 26 May 2026, the new section 220(7) came into force as an appeal provision for disciplinary orders. The amendment revised the neighbouring clause (zzza) and left (zzzb) pointing to the new appeal provision. The express rulemaking authority remains in section 220(6). [Original Gazette, section 220](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=88) · [Section 240](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=97) · [2026 amendment, section 66(f)](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=31) · [Section 70(b)(xxvi)](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=36) · [S.O. 2625(E), items 9 and 13](https://ibbi.gov.in/uploads/legalframwork/d31669ba7f826ee9ebefe58e85d652ec.pdf#page=2)
+
+### Information Technology Act, 2000, section 87(2)(w)
+
+**A1 · A rulemaking entry cites an omitted provision.** The Finance Act, 2017 omitted section 52A on 26 May 2017. It updated the tribunal's name and deleted three adjacent rulemaking entries, (r), (s) and (t). Clause (w) still refers to section 52A for the Chairperson's powers and functions. Section 48(1) makes the Telecom Disputes Settlement and Appellate Tribunal the appellate tribunal under the Act, and section 58 separately provides for its procedure and powers. The defect affects the particular rulemaking entry. [Finance Act, section 169](https://onoe.gov.in/reports/THE-FINANCE-ACT-2017.pdf#page=59) · [India Code, sections 48 and 52A](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_45_76_00001_200021_1517807324077&filename=a2000-21.pdf&type=actfile#page=21) · [Tribunal publication, section 87](https://tdsat.gov.in/admin/introduction/uploads/INFORMATION%20TECHNOLOGY%20ACT.pdf#page=50)
+
+### Petroleum and Natural Gas Regulatory Board Act, 2006, section 57(3)
+
+**A1 · The cognizability list retains a deleted offence.** Section 57(3) includes section 44 in its list of cognizable offences. The Jan Vishwas (Amendment of Provisions) Act, 2026 omitted section 44 from 2 June 2026 and left section 57(3) unchanged. Section 57(3) classifies offences, and its reference cannot itself recreate the omitted offence. Section 28 separately authorises civil penalties within its scope. Repeal savings may matter for conduct predating the omission. [India Code, section 57](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_32_50_00006_200619_1517807324867&filename=a2006-19.pdf&type=actfile#page=23) · [Jan Vishwas Act, Schedule item 61](https://egazette.gov.in/WriteReadData/2026/271642.pdf#page=126) · [S.O. 2796(E)](https://egazette.gov.in/WriteReadData/2026/273179.pdf#page=1)
+
+### Carriage by Road Act, 2007, section 20(2)(b)
+
+**A3 · Reference to a clause never enacted.** The rulemaking list points to section 4(4)(d) for carrier-registration eligibility. Section 4(4) is one unlettered paragraph that requires applicants to satisfy prescribed conditions. Section 20(1) gives the Central Government a general rulemaking power. The 2026 Jan Vishwas amendment to this Act changes section 18, leaving this reference intact. [India Code, section 4](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_30_42_000010_200741_1517807327557&filename=a2007-41.pdf&type=actfile#page=3) · [Section 20](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_30_42_000010_200741_1517807327557&filename=a2007-41.pdf&type=actfile#page=8) · [Jan Vishwas Act, Schedule item 64](https://egazette.gov.in/WriteReadData/2026/271642.pdf#page=134)
+
+## Method and scope
+
+Global Law pins a corpus revision, runs mechanical detectors, reviews candidates with a rebuttal pass, and verifies surviving cases against official publications. This study follows that sequence for references within an Act. The scanner reuses Global Law's reference and repeal-placeholder readers, with adjustments for India Code footnotes and omission markers. An adaptation of the missing-paragraph check looks for explicit English subsection and clause citations such as `clause (f) of sub-section (2) of section 208`. [Global Law methodology](https://github.com/lexifina/global-law/blob/f2c98dd20ed447881b3e22f94c51c840faf89025/vulnerabilities/scripts/README.md) · [Country runs](https://github.com/lexifina/global-law/blob/f2c98dd20ed447881b3e22f94c51c840faf89025/vulnerabilities/COUNTRIES.md) · [Taxonomy](https://github.com/lexifina/global-law/blob/f2c98dd20ed447881b3e22f94c51c840faf89025/vulnerabilities/TAXONOMY.md)
+
+| Check | Flags |
+| --- | ---: |
+| References to omitted or repealed sections (`placeholder_ref`) | 9 |
+| Missing subsections or clauses in a numbered section (`missing_subunit`) | 234 |
+| Total unique source, detector and reference combinations | 243 |
+
+The scan covered 20,582 numbered section files under `central/acts/`. The corpus mixes as-enacted texts and dated consolidations. Review used Gazette amendments, commencement notices, current publisher copies and judgments to resolve that distinction. The Constitution, schedules, subordinate legislation, state Act folders and whole-corpus history fall outside the scan. The flag counts give the size of the review pool for these two checks.
+
+All nine placeholder flags received a text review. Two citations belonged to other Acts, two came from footnote numbers and one occurred in a savings provision. The Railways Act section 197 result needs further review of the effect of the omission of section 176. The three remaining flags are reported above. The subsection results received a targeted review. For example, the two references from IBC section 240 to sections 208 and 220 both reproduced, and the official 2026 amendment changed the legal status of the section 220 reference. Unreviewed rows in the [flag data](data/flags.csv) retain their raw status.
+
+Each published finding was checked against the citing and cited texts, the dates on which relevant amendments took effect, and a competing explanation such as a savings provision, a replacement authority or a separate remedy. Sections 6, 8 and 24 of the General Clauses Act, 1897 provide relevant checks for repeal, re-enactment and continuing subordinate instruments. This research used AI for scanning, candidate review and drafting. [General Clauses Act](https://www.indiacode.nic.in/bitstream/123456789/2328/1/A1897-10.pdf)
+
+## Reproduce the flags
+
+Run from a directory containing `vulnerabilities/tools/scan_references.py` and `vulnerabilities/data/flags.csv`. The first fetch requests the `central/acts` tree at the pinned commit so the scan can run from an extracted copy of those Acts.
+
+```sh
+git init --bare india-acts.git
+git -C india-acts.git fetch --no-tags https://github.com/lexifina/india-law.git \
+  55083ff44e8dac1ea53217074019487d78d34315
+mkdir india-acts
+git -C india-acts.git archive FETCH_HEAD | tar -xf - -C india-acts
+
+git clone --depth 1 --filter=blob:none --no-checkout https://github.com/lexifina/global-law.git
+git -C global-law fetch --depth 1 --filter=blob:none origin f2c98dd20ed447881b3e22f94c51c840faf89025
+git -C global-law sparse-checkout set vulnerabilities/scripts
+git -C global-law switch --detach FETCH_HEAD
+
+python3 -m pip install duckdb pyarrow
+python3 vulnerabilities/tools/scan_references.py india-acts global-law/vulnerabilities/scripts > flags.csv
+cmp flags.csv vulnerabilities/data/flags.csv
+```
