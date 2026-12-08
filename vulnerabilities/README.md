@@ -12,7 +12,7 @@ Section 124(2) supplies a comparable event for amendments of the new assessment 
 
 ### Insolvency and Bankruptcy Code, 2016, section 240(2)(zzj)
 
-**A3 · Reference to a clause never enacted.** The list of regulation-making matters points to section 208(2)(f) for how insolvency professionals perform their functions. Section 208(2) ends at (e), which expressly addresses the manner and conditions of their work. The 2026 amending Act provides for changes to section 208(1) and other parts of section 240. Sections 208(2)(e) and 240(1) still supply authority for regulations. The Board's professional regulations invoke section 208 alongside sections 196, 207 and 240. [Original Gazette, section 208](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=85) · [Section 240](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=96) · [2026 amending Act, section 60](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=29) · [Section 70](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=33) · [Board regulations, preamble](https://ibbi.gov.in/uploads/legalframwork/c717b4646fb873cc0dce119420896355.pdf#page=1)
+**A3 · Reference to a clause never enacted.** The list of regulation-making matters points to section 208(2)(f) for how insolvency professionals perform their functions. Section 208(2) ends at (e), which expressly addresses the manner and conditions of their work. The 2026 amending Act provides for changes to section 208(1) and other parts of section 240. Sections 208(2)(e) and 240(1) still supply authority for regulations. The Board's professional regulations invoke section 208 alongside sections 196, 207 and 240. [Original Gazette, section 208](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=85) · [2026 India Code, section 240](https://indiacode.gov.in/server/api/core/bitstreams/bf689ae0-08e3-47e2-92f2-1711a774254e/content#page=150) · [2026 amending Act, section 60](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=29) · [Section 70](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=33) · [Board regulations, preamble](https://ibbi.gov.in/uploads/legalframwork/c717b4646fb873cc0dce119420896355.pdf#page=1)
 
 ### Insolvency and Bankruptcy Code, 2016, section 240(2)(zzg)
 
@@ -20,7 +20,7 @@ Section 124(2) supplies a comparable event for amendments of the new assessment 
 
 ### Insolvency and Bankruptcy Code, 2016, section 240(2)(zzzb)
 
-**A missing subsection later acquired a different meaning.** The restitution regulation entry cites section 220(7), which was absent from the 2016 Act. Section 220(6)(a)–(c) expressly covers restitution procedure, time limits and payment. On 26 May 2026, the new section 220(7) came into force as an appeal provision for disciplinary orders. The amendment revised the neighbouring clause (zzza) and left (zzzb) pointing to the new appeal provision. The express rulemaking authority remains in section 220(6). [Original Gazette, section 220](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=88) · [Section 240](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=97) · [2026 amendment, section 66(f)](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=31) · [Section 70(b)(xxvi)](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=36) · [S.O. 2625(E), items 9 and 13](https://ibbi.gov.in/uploads/legalframwork/d31669ba7f826ee9ebefe58e85d652ec.pdf#page=2)
+**A missing subsection later acquired a different meaning.** The restitution regulation entry cites section 220(7), which was absent when section 220 commenced on 15 November 2016. Section 220(6)(a)–(c) expressly covers restitution procedure, time limits and payment. On 26 May 2026, the new section 220(7) came into force as an appeal provision for disciplinary orders. The amendment revised the neighbouring clause (zzza) and left (zzzb) pointing to the new appeal provision. The express rulemaking authority remains in section 220(6). [Original Gazette, section 220](https://ibbi.gov.in/webadmin/pdf/legalframwork/2017/Jul/IBC%202016.pdf#page=88) · [2016 commencement, S.O. 3453(E)](https://indiacode.gov.in/server/api/core/bitstreams/bf689ae0-08e3-47e2-92f2-1711a774254e/content#page=15) · [2026 amendment, section 66(f)](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf#page=31) · [S.O. 2625(E), items 9 and 13](https://ibbi.gov.in/uploads/legalframwork/d31669ba7f826ee9ebefe58e85d652ec.pdf#page=2) · [2026 India Code, section 240](https://indiacode.gov.in/server/api/core/bitstreams/bf689ae0-08e3-47e2-92f2-1711a774254e/content#page=151)
 
 ### Information Technology Act, 2000, section 87(2)(w)
 
@@ -50,6 +50,10 @@ All nine placeholder flags received a text review. Two citations belonged to oth
 
 Each published finding was checked against the citing and cited texts, the dates on which relevant amendments took effect, and a competing explanation such as a savings provision, a replacement authority or a separate remedy. Sections 6, 8 and 24 of the General Clauses Act, 1897 provide relevant checks for repeal, re-enactment and continuing subordinate instruments. This research used AI for scanning, candidate review and drafting. [General Clauses Act](https://www.indiacode.nic.in/bitstream/123456789/2328/1/A1897-10.pdf)
 
+## Lean proofs
+
+Eight theorems cover the seven findings in [IndiaReferences.lean](lean/IndiaReferences.lean). The three omission cases reuse Global Law's reference certificates. The other theorems check the clause lists, the subjects of the cited clauses, and the restitution reference before and after 26 May 2026. The source review supplies the numbering, subject and date facts. The report addresses the separate questions of statutory interpretation and practical effect. [Global Law's reference model](https://github.com/lexifina/global-law/blob/f2c98dd20ed447881b3e22f94c51c840faf89025/lean-proofs/law/LegalProofs/History.lean)
+
 ## Reproduce the flags
 
 Run from a directory containing `vulnerabilities/tools/scan_references.py` and `vulnerabilities/data/flags.csv`. The first fetch requests the `central/acts` tree at the pinned commit so the scan can run from an extracted copy of those Acts.
@@ -69,4 +73,15 @@ git -C global-law switch --detach FETCH_HEAD
 python3 -m pip install duckdb pyarrow
 python3 vulnerabilities/tools/scan_references.py india-acts global-law/vulnerabilities/scripts > flags.csv
 cmp flags.csv vulnerabilities/data/flags.csv
+```
+
+With Lean 4.35.0, the version pinned by Global Law, verify the theorems from the same directory after checking out Global Law above.
+
+```sh
+git -C global-law sparse-checkout add lean-proofs/law
+india_proof="$PWD/vulnerabilities/lean/IndiaReferences.lean"
+(
+  cd global-law/lean-proofs
+  lake build +LegalProofs.History && lake env lean -DwarningAsError=true "$india_proof"
+)
 ```
