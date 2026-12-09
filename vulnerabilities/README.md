@@ -96,6 +96,8 @@ The [consumer commission procedure audit](CONSUMER-COMMISSION-PROCEDURE-AUDIT.md
 
 The [e-commerce rules rollout audit](ECOMMERCE-RULES-ROLLOUT-AUDIT.md) checks pricing, complaint handling, dark-pattern certificates, origin filters, food labelling, and seller identifiers. It adds twenty-one findings with [Lean proofs](lean/IndiaEcommerceRulesRollout.lean).
 
+The [food-safety licensing audit](FOOD-SAFETY-LICENSING-AUDIT.md) checks suspensions and appeals, the 2026 transition, fees and thresholds, street vendors, returns, and municipal trade-licence requirements. It adds twenty-seven findings with [Lean proofs](lean/IndiaFoodSafetyLicensing.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
