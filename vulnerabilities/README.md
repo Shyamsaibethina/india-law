@@ -102,6 +102,8 @@ The [food-safety enforcement audit](FOOD-SAFETY-ENFORCEMENT-AUDIT.md) checks adj
 
 The [medical-products regulation audit](MEDICAL-PRODUCTS-REGULATION-AUDIT.md) checks statutory penalties, compounding, debarment, device permissions, testing fees and cosmetics registration. It adds twenty-seven findings with [Lean proofs](lean/IndiaMedicalProductsRegulation.lean).
 
+The [bank nomination and deceased-claims audit](BANK-NOMINATION-AND-DECEASED-CLAIMS-AUDIT.md) checks the 2025 nomination changes, all seven current RBI bank-class directions and one bank's claims policy. It adds seventeen findings with [Lean proofs](lean/IndiaBankNominationAndDeceasedClaims.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
