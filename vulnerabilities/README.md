@@ -1,10 +1,12 @@
-# Vulnerabilities in Indian central legislation
+# Vulnerabilities in Indian legislation
 
 A reference audit of the 455 Act folders at [`758a0a0`](https://github.com/lexifina/india-law/commit/758a0a03fcbecc8579e061fd4681f2662a2c9506) surfaced **six drafting defects** that held up against official sources. A neighbouring reference examined during review brought the total to **seven across five Acts**. The findings describe the published text and the legal provisions that limit its practical effects. Sources were checked through 8 December 2026.
 
 The [expanded audit](EXPANDED-AUDIT.md) adds checks across the Constitution, central and state legislation, gazettes, union territories and regulators. It records the detector coverage, additional source-verified cases and their [Lean proofs](lean/IndiaExpanded.lean).
 
 The [continuing audit](CONTINUING-AUDIT.md) tracks unresolved detector flags, checks publisher records beyond the pinned Git corpus, and records further source-verified cases with [Lean proofs](lean/IndiaContinuation.lean).
+
+The [PDF audit](PDF-AUDIT.md) screens Nagaland publications outside India Code's structured section collection and records source-verified cases with [Lean proofs](lean/IndiaPdfAudit.lean).
 
 ## Findings
 
