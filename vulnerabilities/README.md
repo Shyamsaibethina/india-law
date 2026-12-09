@@ -88,6 +88,8 @@ The [highway user fee audit](HIGHWAY-USER-FEE-AUDIT.md) checks national and loca
 
 The [BIS conformity orders audit](BIS-CONFORMITY-ORDERS-AUDIT.md) checks appliance scope, transition and import tables, licence periods and provisional standards, and hallmarking charges. It adds sixteen findings with [Lean proofs](lean/IndiaBisConformityOrders.lean).
 
+The [Competition Act procedure audit](COMPETITION-PROCEDURE-AUDIT.md) checks merger review clocks, forms and fees, the settlement and commitment procedures, and the Commission's published filing guidance. It adds nineteen findings with [Lean proofs](lean/IndiaCompetitionProcedure.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
