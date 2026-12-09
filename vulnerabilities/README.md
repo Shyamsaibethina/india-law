@@ -38,6 +38,8 @@ The [Odisha Jan Vishwas audit](ODISHA-JAN-VISHWAS-2026-AUDIT.md) indexes 48 entr
 
 The [Chhattisgarh Jan Vishwas audit](CHHATTISGARH-JAN-VISHWAS-2025-AUDIT.md) indexes all 22 schedule entries across the two Acts and checks the later departmental allocation. It adds nine findings with [Lean proofs](lean/IndiaChhattisgarhJanVishwas2025.lean).
 
+The [Bihar and Chhattisgarh Ease of Doing Business audit](STATE-EASE-OF-DOING-BUSINESS-2026-AUDIT.md) checks both Acts, their schedules and Bihar's three implementing notifications. It adds twelve findings with [Lean proofs](lean/IndiaStateEaseOfDoingBusiness2026.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
