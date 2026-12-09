@@ -42,6 +42,8 @@ The [Bihar and Chhattisgarh Ease of Doing Business audit](STATE-EASE-OF-DOING-BU
 
 The [Odisha apartment registration and repeal audit](ODISHA-APARTMENT-REGISTRATION-2026-AUDIT.md) checks the Apartment Act, final forms, stamp amendment, registration procedure and profession-tax repeal. It adds ten findings with [Lean proofs](lean/IndiaOdishaApartmentRegistration2026.lean).
 
+The [Union Jan Vishwas commencement and enforcement audit](UNION-JAN-VISHWAS-TRANSITIONS-2026-AUDIT.md) identifies appointment notices for 79 schedule entries and extends the earlier reference screen to 46 additional entries. It adds nine findings with [Lean proofs](lean/IndiaUnionJanVishwasTransitions2026.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)

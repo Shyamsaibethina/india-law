@@ -44,7 +44,7 @@ def listed_sections(raw):
             raise ValueError(token[0])
 
 
-def schedule(pdf):
+def schedule_text(pdf):
     pages = [HEADING.sub("", p.extract_text()) for p in PdfReader(pdf).pages]
     starts = []
     offsets = []
@@ -61,6 +61,11 @@ def schedule(pdf):
         start_page = max(page for offset, page in offsets if offset <= start.start())
         title = compact(start[4]).replace("- ", "-")
         text = gazette[start.end():end.start() if end else len(gazette)]
+        yield int(start[1]), start[2], start[3], title, start_page, text
+
+
+def schedule(pdf):
+    for item, year, number, title, start_page, text in schedule_text(pdf):
         direct = {n for match in DIRECT.finditer(text) for n in listed_sections(compact(match[1]))}
         subunits = set()
         frontier = [m.start() for m in BLOCK.finditer(text)]
@@ -70,7 +75,7 @@ def schedule(pdf):
                 for match in SUBSECTION.finditer(compact(block)):
                     subunits.update((section[1].lower(), unit[1:-1].lower())
                                     for unit in re.findall(SUBUNIT, match[1], re.I))
-        yield (int(start[1]), start[2], start[3], title, start_page, direct, subunits,
+        yield (item, year, number, title, start_page, direct, subunits,
                [compact(m[0]) for m in WHOLE.finditer(text)])
 
 
