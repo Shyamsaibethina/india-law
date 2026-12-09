@@ -64,6 +64,8 @@ The [mediation rollout audit](MEDIATION-ROLLOUT-AUDIT.md) checks the staggered c
 
 The [data protection rollout audit](DATA-PROTECTION-ROLLOUT-AUDIT.md) checks the phased DPDP Act and Rules, Consent Manager procedure, and RTI and state-programme references. It adds twelve findings with [Lean proofs](lean/IndiaDataProtectionRollout.lean).
 
+The [telecommunications audit](TELECOM-AUTHORISATION-AUDIT.md) checks the staggered commencement of the Telecommunications Act, six authorisation and migration rulebooks, and the TRAI complaint-redressal transition. It adds sixteen findings with [Lean proofs](lean/IndiaTelecomAuthorisation.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
