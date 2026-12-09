@@ -66,6 +66,8 @@ The [data protection rollout audit](DATA-PROTECTION-ROLLOUT-AUDIT.md) checks the
 
 The [telecommunications audit](TELECOM-AUTHORISATION-AUDIT.md) checks the staggered commencement of the Telecommunications Act, six authorisation and migration rulebooks, and the TRAI complaint-redressal transition. It adds sixteen findings with [Lean proofs](lean/IndiaTelecomAuthorisation.lean).
 
+The [insolvency rollout audit](INSOLVENCY-ROLLOUT-AUDIT.md) checks the 2026 Code amendments, staged commencement, filing and regulator forms, and the liquidation and personal-guarantor procedures. It adds thirteen findings with [Lean proofs](lean/IndiaInsolvencyRollout.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
