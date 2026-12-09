@@ -94,8 +94,8 @@ def excerpt(text, start, end):
     return " ".join(text[max(0, start - 80):end + 85].split())
 
 
-def inventory(corpus):
-    for category, pattern in CORPUS:
+def inventory(corpus, scopes=CORPUS):
+    for category, pattern in scopes:
         for path in sorted(corpus.glob(pattern)):
             raw = path.read_text(encoding="utf-8")
             body = raw.partition("\nNotes in the official text:")[0]

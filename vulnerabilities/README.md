@@ -56,6 +56,8 @@ The [maritime recodification audit](MARITIME-RECODIFICATION-2025-AUDIT.md) index
 
 The [immigration recodification audit](IMMIGRATION-RECODIFICATION-2025-AUDIT.md) checks the 2025 Act, rules, orders and subsequent changes, including reporting deadlines, appeal authority and repeal savings. It adds eight findings with [Lean proofs](lean/IndiaImmigrationRecodification2025.lean).
 
+The [civil aviation transition audit](CIVIL-AVIATION-TRANSITION-AUDIT.md) checks the 2024 Act and the rules scheduled for January 2027, including airport fees, licensing, penalties and associated financing rules. It adds twelve findings with [Lean proofs](lean/IndiaCivilAviationTransition.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
