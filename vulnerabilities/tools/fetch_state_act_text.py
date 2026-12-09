@@ -5,7 +5,9 @@ import csv
 import gzip
 import hashlib
 import json
+import re
 from concurrent.futures import ThreadPoolExecutor
+from http.client import IncompleteRead
 from pathlib import Path
 from threading import Lock
 from time import monotonic, sleep
@@ -25,6 +27,7 @@ COLLECTIONS = {
     'himachal-pradesh': 'f086eea6-73be-425f-a857-ee690fdd7cdb',
 }
 FIELDS = ('source_id', 'jurisdiction', 'title', 'year', 'act_number', 'item_uuid', 'pdf_url', 'text_url', 'download_status', 'sha256')
+NETWORK_ERRORS = (URLError, TimeoutError, ConnectionError, IncompleteRead)
 request_lock = Lock()
 next_request = 0.0
 
@@ -34,8 +37,18 @@ def metadata(item, key):
     return values[0]['value'] if values else ''
 
 
-def catalogue_entries(catalogues):
-    for state, scope in COLLECTIONS.items():
+def collection_pair(value):
+    state, separator, scope = value.partition('=')
+    if separator and re.fullmatch(r'[a-z]+(?:-[a-z]+)*', state):
+        try:
+            return state, str(UUID(scope))
+        except ValueError:
+            pass
+    raise argparse.ArgumentTypeError('expected a jurisdiction slug and collection UUID as slug=uuid')
+
+
+def catalogue_entries(catalogues, collections):
+    for state, scope in collections.items():
         root = catalogues / scope
         coverage = json.loads((root / 'coverage.json').read_text())
         found = set()
@@ -85,7 +98,7 @@ def fetch(url):
             if attempt == 2 or exc.code not in (429, 500, 502, 503, 504):
                 raise
             sleep(12 if exc.code == 429 else 2 ** attempt)
-        except (URLError, TimeoutError):
+        except NETWORK_ERRORS:
             if attempt == 2:
                 raise
             sleep(2 ** attempt)
@@ -133,7 +146,7 @@ def inspect(entry, output):
             row['download_status'] = 'no_original_pdf'
     except HTTPError as exc:
         row['download_status'] = f'http_{exc.code}'
-    except (URLError, TimeoutError):
+    except NETWORK_ERRORS:
         row['download_status'] = 'network_error'
     except (ValueError, KeyError) as exc:
         row['download_status'] = 'invalid_response'
@@ -166,7 +179,11 @@ def main():
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument('--catalogues', type=Path, help='cached collections from fetch_india_code.py')
     source.add_argument('--manifest', type=Path, help='replay selected text bitstreams by hash')
+    parser.add_argument('--collection', action='append', type=collection_pair, metavar='SLUG=UUID',
+                        help='select a cached collection instead of the four default state collections')
     args = parser.parse_args()
+    if args.collection and not args.catalogues:
+        parser.error('--collection requires --catalogues')
     for name in ('text', 'records'):
         (args.output / name).mkdir(exist_ok=True, parents=True)
     if args.manifest:
@@ -174,7 +191,11 @@ def main():
             entries = list(csv.DictReader(stream))
         operation = replay
     else:
-        entries = sorted(catalogue_entries(args.catalogues), key=lambda r: (r['year'], r['item_uuid']), reverse=True)
+        collections = dict(args.collection) if args.collection else COLLECTIONS
+        if args.collection and (len(collections) != len(args.collection) or len(set(collections.values())) != len(collections)):
+            parser.error('jurisdiction slugs and collection UUIDs must be unique')
+        entries = sorted(catalogue_entries(args.catalogues, collections),
+                         key=lambda r: (r['year'], r['item_uuid']), reverse=True)
         operation = inspect
     if len({r['source_id'] for r in entries}) != len(entries):
         raise ValueError('Source IDs must be unique')

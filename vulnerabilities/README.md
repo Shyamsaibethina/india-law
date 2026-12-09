@@ -10,6 +10,8 @@ The [PDF audit](PDF-AUDIT.md) screens Nagaland publications outside India Code's
 
 The [state text audit](STATE-TEXT-AUDIT.md) uses India Code's searchable PDF text to extend coverage to Assam, Odisha, Karnataka and Himachal Pradesh. It adds source-verified findings with [Lean proofs](lean/IndiaStateTextAudit.lean).
 
+The [further state audit](FURTHER-STATE-AUDIT.md) extends this screen to additional state and territory collections, recovered PDFs and newer Gazettes. It includes [Lean proofs](lean/IndiaStateTextContinuation.lean) for the new findings.
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
