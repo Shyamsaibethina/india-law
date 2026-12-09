@@ -8,6 +8,8 @@ The [continuing audit](CONTINUING-AUDIT.md) tracks unresolved detector flags, ch
 
 The [PDF audit](PDF-AUDIT.md) screens Nagaland publications outside India Code's structured section collection and records source-verified cases with [Lean proofs](lean/IndiaPdfAudit.lean).
 
+The [state text audit](STATE-TEXT-AUDIT.md) uses India Code's searchable PDF text to extend coverage to Assam, Odisha, Karnataka and Himachal Pradesh. It adds source-verified findings with [Lean proofs](lean/IndiaStateTextAudit.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
