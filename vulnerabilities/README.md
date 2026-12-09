@@ -98,6 +98,8 @@ The [e-commerce rules rollout audit](ECOMMERCE-RULES-ROLLOUT-AUDIT.md) checks pr
 
 The [food-safety licensing audit](FOOD-SAFETY-LICENSING-AUDIT.md) checks suspensions and appeals, the 2026 transition, fees and thresholds, street vendors, returns, and municipal trade-licence requirements. It adds twenty-seven findings with [Lean proofs](lean/IndiaFoodSafetyLicensing.lean).
 
+The [food-safety enforcement audit](FOOD-SAFETY-ENFORCEMENT-AUDIT.md) checks adjudication and laboratory appeals, import review, laboratory registration, and state dairy orders. It adds twenty-seven findings with [Lean proofs](lean/IndiaFoodSafetyEnforcement.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
