@@ -94,6 +94,8 @@ The [insurance law rollout audit](INSURANCE-LAW-TRANSITION-AUDIT.md) checks owne
 
 The [consumer commission procedure audit](CONSUMER-COMMISSION-PROCEDURE-AUDIT.md) checks case admission, filings, fees, appeals, mediation refunds, and public guidance for consumer commissions. It adds twenty findings with [Lean proofs](lean/IndiaConsumerCommissionProcedure.lean).
 
+The [e-commerce rules rollout audit](ECOMMERCE-RULES-ROLLOUT-AUDIT.md) checks pricing, complaint handling, dark-pattern certificates, origin filters, food labelling, and seller identifiers. It adds twenty-one findings with [Lean proofs](lean/IndiaEcommerceRulesRollout.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
