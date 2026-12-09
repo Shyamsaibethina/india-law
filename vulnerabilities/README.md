@@ -12,6 +12,8 @@ The [state text audit](STATE-TEXT-AUDIT.md) uses India Code's searchable PDF tex
 
 The [further state audit](FURTHER-STATE-AUDIT.md) extends this screen to additional state and territory collections, recovered PDFs and newer Gazettes. It includes [Lean proofs](lean/IndiaStateTextContinuation.lean) for the new findings.
 
+The [amendment review](AMENDMENT-REVIEW.md) checks omissions in the 2026 Union Jan Vishwas schedule, substitutions in Arunachal Pradesh and additional recovered Gazette scans. It adds twelve findings with [Lean proofs](lean/IndiaAmendmentReview.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
@@ -56,7 +58,7 @@ Global Law pins a corpus revision, runs mechanical detectors, reviews candidates
 
 The scan covered 20,582 numbered section files under `central/acts/`. The corpus mixes as-enacted texts and dated consolidations. Review used Gazette amendments, commencement notices, current publisher copies and judgments to resolve that distinction. The Constitution, schedules, subordinate legislation, state Act folders and whole-corpus history fall outside the scan. The flag counts give the size of the review pool for these two checks.
 
-All nine placeholder flags received a text review. Two citations belonged to other Acts, two came from footnote numbers and one occurred in a savings provision. The Railways Act section 197 result needs further review of the effect of the omission of section 176. The three remaining flags are reported above. The subsection results received a targeted review. For example, the two references from IBC section 240 to sections 208 and 220 both reproduced, and the official 2026 amendment changed the legal status of the section 220 reference. Unreviewed rows in the [flag data](data/flags.csv) retain their raw status.
+All nine placeholder flags received a text review. Two citations belonged to other Acts, two came from footnote numbers and one occurred in a savings provision. The [amendment review](AMENDMENT-REVIEW.md#railways-act-1989-section-197) verifies the Railways Act's retained section 197 references and the omission of section 176. The three remaining flags are reported above. The subsection results received a targeted review. For example, the two references from IBC section 240 to sections 208 and 220 both reproduced, and the official 2026 amendment changed the legal status of the section 220 reference. Unreviewed rows in the [flag data](data/flags.csv) retain their raw status.
 
 Each published finding was checked against the citing and cited texts, the dates on which relevant amendments took effect, and a competing explanation such as a savings provision, a replacement authority or a separate remedy. Sections 6, 8 and 24 of the General Clauses Act, 1897 provide relevant checks for repeal, re-enactment and continuing subordinate instruments. This research used AI for scanning, candidate review and drafting. [General Clauses Act](https://www.indiacode.nic.in/bitstream/123456789/2328/1/A1897-10.pdf)
 
