@@ -38,7 +38,9 @@ CHECKS = {
     ),
 }
 REGISTRATION = re.compile(
-    r"(?<!\w)(\d{1,3}/[NESW]/FSSAI/20\d{2})\s+(TC-\d{3,6})(?!\d)", re.I,
+    r"(?<!\w)(\d{1,3}/[NESW]/FSSAI/20\d{2})\s+"
+    r"(TC\s*[-–]?\s*\d{3,6}|NABLT[A-Z0-9]+)(?!\w)",
+    re.I,
 )
 REGISTERS = ("lab-validity-november-2026.pdf", "lab-validity-december-2026.pdf")
 
@@ -48,7 +50,8 @@ def registration_collisions(selected):
         records = defaultdict(set)
         for page, body in selected[source].items():
             for registration, certificate in REGISTRATION.findall(body):
-                records[registration.upper()].add((page, certificate.upper()))
+                certificate = re.sub(r"^TC\s*[-–]?\s*", "TC-", certificate.upper())
+                records[registration.upper()].add((page, certificate))
         for registration, locations in sorted(records.items()):
             certificates = {certificate for _, certificate in locations}
             if len(certificates) > 1:
