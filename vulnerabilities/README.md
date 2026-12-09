@@ -54,6 +54,8 @@ The [2026 central labour rules audit](CENTRAL-LABOUR-RULES-2026-AUDIT.md) checks
 
 The [maritime recodification audit](MARITIME-RECODIFICATION-2025-AUDIT.md) indexes five 2025 Acts, screens 49 implementing rulebooks and traces older Act references. It adds eight findings with [Lean proofs](lean/IndiaMaritimeRecodification2025.lean).
 
+The [immigration recodification audit](IMMIGRATION-RECODIFICATION-2025-AUDIT.md) checks the 2025 Act, rules, orders and subsequent changes, including reporting deadlines, appeal authority and repeal savings. It adds eight findings with [Lean proofs](lean/IndiaImmigrationRecodification2025.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
