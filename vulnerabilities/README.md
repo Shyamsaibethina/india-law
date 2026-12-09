@@ -86,6 +86,8 @@ The [electricity captive-access audit](ELECTRICITY-CAPTIVE-ACCESS-AUDIT.md) chec
 
 The [highway user fee audit](HIGHWAY-USER-FEE-AUDIT.md) checks national and local pass terms, digital payment and e-notice procedures, overloading references, and vehicle-service restrictions. It adds twenty findings with [Lean proofs](lean/IndiaHighwayUserFees.lean).
 
+The [BIS conformity orders audit](BIS-CONFORMITY-ORDERS-AUDIT.md) checks appliance scope, transition and import tables, licence periods and provisional standards, and hallmarking charges. It adds sixteen findings with [Lean proofs](lean/IndiaBisConformityOrders.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
