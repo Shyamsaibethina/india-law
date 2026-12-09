@@ -48,6 +48,8 @@ The [2023 Union Jan Vishwas rollout audit](UNION-JAN-VISHWAS-2023-ROLLOUT-AUDIT.
 
 The [2023 Union Jan Vishwas omissions audit](UNION-JAN-VISHWAS-2023-REFERENCES-AUDIT.md) indexes 70 deleted units and checks surviving references, penalty scope and transition dates. It adds seven findings with [Lean proofs](lean/IndiaUnionJanVishwasReferences2023.lean).
 
+The [2026 income-tax forms audit](INCOME-TAX-FORMS-2026-AUDIT.md) indexes all 333 rules and 190 numbered forms in the March Gazette. It adds four findings with [Lean proofs](lean/IndiaIncomeTaxForms2026.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
