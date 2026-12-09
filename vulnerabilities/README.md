@@ -44,6 +44,8 @@ The [Odisha apartment registration and repeal audit](ODISHA-APARTMENT-REGISTRATI
 
 The [Union Jan Vishwas commencement and enforcement audit](UNION-JAN-VISHWAS-TRANSITIONS-2026-AUDIT.md) identifies appointment notices for 79 schedule entries and extends the earlier reference screen to 46 additional entries. It adds nine findings with [Lean proofs](lean/IndiaUnionJanVishwasTransitions2026.lean).
 
+The [2023 Union Jan Vishwas rollout audit](UNION-JAN-VISHWAS-2023-ROLLOUT-AUDIT.md) locates appointments for all 42 earlier schedule entries and compares the 12 Acts shared with the 2026 schedule. It adds seven findings with [Lean proofs](lean/IndiaUnionJanVishwasRollout2023.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
