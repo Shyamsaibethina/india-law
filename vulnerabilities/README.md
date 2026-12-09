@@ -26,6 +26,8 @@ The [Bihar labour rules review](BIHAR-LABOUR-RULES.md) checks four final ruleboo
 
 The [Gujarat 2026 audit](GUJARAT-2026-AUDIT.md) screens all 398 sections of the enacted Uniform Civil Code and selected business, education, public services, fire-safety and planning instruments. It adds thirteen findings with [Lean proofs](lean/IndiaGujarat2026Audit.lean).
 
+The [Uttarakhand 2026 audit](UTTARAKHAND-2026-AUDIT.md) checks the seven Jan Vishwas schedule entries and the final wage and industrial relations rules and forms. It adds nineteen findings with [Lean proofs](lean/IndiaUttarakhand2026Audit.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
