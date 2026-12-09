@@ -84,6 +84,8 @@ The [Waqf implementation audit](WAQF-IMPLEMENTATION-AUDIT.md) checks portal fili
 
 The [electricity captive-access audit](ELECTRICITY-CAPTIVE-ACCESS-AUDIT.md) checks captive status and surcharge rules, verification transitions, green open-access eligibility, and Gujarat banking calculations and filings. It adds twenty findings with [Lean proofs](lean/IndiaElectricityCaptiveAccess.lean).
 
+The [highway user fee audit](HIGHWAY-USER-FEE-AUDIT.md) checks national and local pass terms, digital payment and e-notice procedures, overloading references, and vehicle-service restrictions. It adds twenty findings with [Lean proofs](lean/IndiaHighwayUserFees.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
