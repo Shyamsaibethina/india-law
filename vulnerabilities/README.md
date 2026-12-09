@@ -80,6 +80,8 @@ The [GST Appellate Tribunal audit](GSTAT-ROLLOUT-AUDIT.md) checks appeal deadlin
 
 The [railway administration audit](RAILWAY-ADMINISTRATION-AUDIT.md) checks refund guidance and commencement, station penalty collection, and Claims Tribunal procedure and appointments. It adds thirteen findings with [Lean proofs](lean/IndiaRailwayAdministration.lean).
 
+The [Waqf implementation audit](WAQF-IMPLEMENTATION-AUDIT.md) checks portal filing and registration, accounts and audit notices, the consolidated appeal provisions, and published Maharashtra and Uttarakhand rules. It adds twenty-two findings with [Lean proofs](lean/IndiaWaqfImplementation.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
