@@ -34,6 +34,8 @@ The [state metrology and repeal audit](METROLOGY-AND-REPEAL-2026-AUDIT.md) adds 
 
 The [Rajasthan Jan Vishwas audit](RAJASTHAN-JAN-VISHWAS-2026-AUDIT.md) compares all 11 entries in the 2026 Act and the earlier ordinance in both published languages. It adds nine findings with [Lean proofs](lean/IndiaRajasthanJanVishwas2026.lean).
 
+The [Odisha Jan Vishwas audit](ODISHA-JAN-VISHWAS-2026-AUDIT.md) indexes 48 entries across the ordinance and both Acts and checks the related shops amendment. It adds eleven findings with [Lean proofs](lean/IndiaOdishaJanVishwas2026.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
