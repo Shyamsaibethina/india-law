@@ -14,6 +14,8 @@ The [further state audit](FURTHER-STATE-AUDIT.md) extends this screen to additio
 
 The [amendment review](AMENDMENT-REVIEW.md) checks omissions in the 2026 Union Jan Vishwas schedule, substitutions in Arunachal Pradesh and additional recovered Gazette scans. It adds twelve findings with [Lean proofs](lean/IndiaAmendmentReview.lean).
 
+The [state and territory amendment review](STATE-AMENDMENT-REVIEW.md) checks ten enacted Gazettes for omissions, appeal deadlines and earlier code names. It adds eight findings with [Lean proofs](lean/IndiaStateAmendmentReview.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
