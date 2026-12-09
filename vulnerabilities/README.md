@@ -68,6 +68,8 @@ The [telecommunications audit](TELECOM-AUTHORISATION-AUDIT.md) checks the stagge
 
 The [insolvency rollout audit](INSOLVENCY-ROLLOUT-AUDIT.md) checks the 2026 Code amendments, staged commencement, filing and regulator forms, and the liquidation and personal-guarantor procedures. It adds thirteen findings with [Lean proofs](lean/IndiaInsolvencyRollout.lean).
 
+The [water pollution rollout audit](WATER-POLLUTION-ROLLOUT-AUDIT.md) checks state adoption of the 2024 amendment, the consent and adjudication instruments, and the Environmental Protection Fund rules. It adds thirteen findings with [Lean proofs](lean/IndiaWaterPollutionRollout.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
