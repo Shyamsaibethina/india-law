@@ -20,6 +20,8 @@ The [regional amendment review](REGIONAL-AMENDMENT-REVIEW.md) checks six further
 
 The [decriminalisation review](DECRIMINALISATION-REVIEW.md) checks enacted changes in Karnataka, Madhya Pradesh and Sikkim. It adds nine findings with [Lean proofs](lean/IndiaDecriminalisationReview.lean), including a renumbered municipal penalty column and retained procedural powers.
 
+The [Maharashtra labour rules review](MAHARASHTRA-LABOUR-RULES.md) compares three final rulebooks with their parent Codes, prescribed forms and Marathi counterparts. It adds twelve findings with [Lean proofs](lean/IndiaMaharashtraLabourRules.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
