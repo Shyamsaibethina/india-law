@@ -9,9 +9,15 @@ from pathlib import Path
 
 
 PAGE_BREAK = re.compile(r"^--- PDF (\d+) ---\n", re.M)
-RULE_HEADING = re.compile(r"(?m)^(?:[^\n]*(?:शास|शाास)[^\n]*?\s)?[ \t]*(\d{1,3})\.[ \t]*([A-Za-z(])")
-FORM_LABEL = r"([IVXLCDM]+(?:\s*[-–]\s*[A-Z])?)\b"
-FORM_HEADING = re.compile(r"(?im)^\s*(?:[^\n]*(?:शास|शाास)[^\n]*?)?form\s*[-–—]?\s*" + FORM_LABEL + r"\s*(?=\n|\[|\()")
+RULE_HEADING = re.compile(
+    r"(?m)^(?:[^\n]*(?:शास|शाास)[^\n]*?\s)?[ \t]*(\d{1,3})[ \t]*\.[ \t]*([A-Za-z(])"
+)
+FIRST_RULE = re.compile(r"(?im)^[ \t]*1[ \t]*\.[ \t]*Short title\b")
+FORM_LABEL = r"([IVXLCDM]+(?:[ \t]*[-–][ \t]*[A-Z]|(?-i:A))?)\b"
+FORM_HEADING = re.compile(
+    r"(?im)^\s*(?:[^\n]*(?:शास|शाास)[^\n]*?)?form\s*[-–—]?\s*"
+    + FORM_LABEL + r"[.,]?\s*(?=\n|\[|\()"
+)
 FORM_REF = re.compile(r"(?i)\bform\s*[-–—]?\s*" + FORM_LABEL)
 RULE_REF = re.compile(r"(?i)(?<![\w-])rules?\s*[-–—]?\s*(\d{1,3})\b(?:[ \t]*\(\s*([0-9]+)\s*\))?")
 SUBSECTION_REF = re.compile(
@@ -23,7 +29,7 @@ FOREIGN_ACT = re.compile(r"(?i)\s+of\s+the\s+[^,.\n]{2,100}\s+Act\b")
 
 
 def form_id(value):
-    return re.sub(r"\s+", "", value.upper().replace("–", "-"))
+    return re.sub(r"\s+", "", value.upper().replace("–", "-").replace("-A", "A"))
 
 
 def write_csv(path, header, rows):
@@ -60,6 +66,11 @@ def scan(entry, pdf_dir, code_dir):
     )
     text, offsets = join_pages(pages, first, last)
     forms_offset = offsets[forms_start - first]
+    if entry.get("forms_share_page") == "yes":
+        heading = FORM_HEADING.search(text, forms_offset, offsets[forms_start - first + 1])
+        if heading is None:
+            raise ValueError(f"{document}: missing form heading on page {forms_start}")
+        forms_offset = heading.start()
 
     def page_at(offset):
         return first + bisect_right(offsets, offset) - 1
@@ -71,7 +82,8 @@ def scan(entry, pdf_dir, code_dir):
                      " ".join(target.split()), " ".join(evidence.split())))
 
     rule_starts = []
-    for match in RULE_HEADING.finditer(text, 0, forms_offset):
+    first_rule = FIRST_RULE.search(text, 0, forms_offset)
+    for match in RULE_HEADING.finditer(text, first_rule.start() if first_rule else 0, forms_offset):
         expected = len(rule_starts) + 1
         if int(match[1]) == expected:
             rule_starts.append(match.start(1))

@@ -22,6 +22,8 @@ The [decriminalisation review](DECRIMINALISATION-REVIEW.md) checks enacted chang
 
 The [Maharashtra labour rules review](MAHARASHTRA-LABOUR-RULES.md) compares three final rulebooks with their parent Codes, prescribed forms and Marathi counterparts. It adds twelve findings with [Lean proofs](lean/IndiaMaharashtraLabourRules.lean).
 
+The [Bihar labour rules review](BIHAR-LABOUR-RULES.md) checks four final rulebooks, Hindi and English wage schedules, and later registration and inspection notices. It adds seventeen findings with [Lean proofs](lean/IndiaBiharLabourRules.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
