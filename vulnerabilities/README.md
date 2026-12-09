@@ -52,6 +52,8 @@ The [2026 income-tax forms audit](INCOME-TAX-FORMS-2026-AUDIT.md) indexes all 33
 
 The [2026 central labour rules audit](CENTRAL-LABOUR-RULES-2026-AUDIT.md) checks all four May rulebooks and their 84 form labels against the Labour Codes and later corrections. It adds ten findings with [Lean proofs](lean/IndiaCentralLabourRules2026.lean).
 
+The [maritime recodification audit](MARITIME-RECODIFICATION-2025-AUDIT.md) indexes five 2025 Acts, screens 49 implementing rulebooks and traces older Act references. It adds eight findings with [Lean proofs](lean/IndiaMaritimeRecodification2025.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
