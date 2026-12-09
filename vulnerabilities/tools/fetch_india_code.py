@@ -25,9 +25,8 @@ def parse_page(raw):
     return result["page"], items
 
 
-def request_page(scope, number):
-    query = urlencode({"scope": scope, "size": PAGE_SIZE, "page": number})
-    request = Request(f"{API}?{query}", headers={"Accept": "application/json", "Accept-Encoding": "gzip"})
+def request_json(url):
+    request = Request(url, headers={"Accept": "application/json", "Accept-Encoding": "gzip"})
     for attempt in range(4):
         try:
             with urlopen(request, timeout=35) as response:
@@ -42,6 +41,11 @@ def request_page(scope, number):
             if attempt == 3:
                 raise
             time.sleep(2 ** (attempt + 1))
+
+
+def request_page(scope, number, size=PAGE_SIZE):
+    query = urlencode({"scope": scope, "size": size, "page": number})
+    return request_json(f"{API}?{query}")
 
 
 def cache_collection(output, scope, page_limit):

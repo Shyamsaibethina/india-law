@@ -138,6 +138,20 @@ theorem up_rent_rule_entries_miss_their_statutory_subjects :
       (upRentRule44h.1, upRentRule44h.2.1) = (35, 1) ∧ upRent35FirstClauses.contains upRentRule44h.2.2 = false ∧
       upRentProvisions.contains ((34, 1, "h"), .otherCivilCourtPowers) = true := by decide
 
+-- The 2020 Jammu and Kashmir adaptation order removed §4(2)(a), leaving (b) and (c).
+private def jkAgrarianCeilingException : String := "a"
+private def jkAgrarianVestingExceptions : List String := ["b", "c"]
+
+theorem jk_agrarian_ceiling_exception_cites_omitted_clause :
+    jkAgrarianVestingExceptions.contains jkAgrarianCeilingException = false := by decide
+
+-- The restoration regulation entry points to §81(7). The provision ends at subsection (6).
+private def jkWaterLandRestorationCitation : Nat := 7
+private def jkWaterSection81Subsections : List Nat := [1, 2, 3, 4, 5, 6]
+
+theorem jk_water_restoration_rule_cites_absent_subsection :
+    jkWaterSection81Subsections.contains jkWaterLandRestorationCitation = false := by decide
+
 -- The 2011 fund reference survived the 2022 replacement of the target. The model tracks the original subdivision.
 private def municipalFundReference : RefFlag where
   citing := [(20260515, true)]
@@ -145,6 +159,30 @@ private def municipalFundReference : RefFlag where
 
 theorem municipal_fund_refers_to_removed_subdivision :
     municipalFundReference.certified 20261208 = true := by decide
+
+-- The India Code consolidation retains §2(e)'s reference after Finance Act 2015 §139 omitted §6(3).
+private def femaCapitalAccountReference : RefFlag where
+  citing := [(20261208, true)]
+  target := [(20191015, false), (20191014, true)]
+
+theorem fema_capital_account_definition_cites_omitted_subsection :
+    femaCapitalAccountReference.certified 20261208 = true := by decide
+
+-- The August 2026 omission removed §49(2), while the compounding paragraph in §34 still names it.
+private def delhiDevelopmentCompoundingReference : RefFlag where
+  citing := [(20261208, true)]
+  target := [(20260801, false), (20260731, true)]
+
+theorem delhi_compounding_clause_cites_omitted_subsection :
+    delhiDevelopmentCompoundingReference.certified 20261208 = true := by decide
+
+-- The 2013 amendment omitted §14(7). Section 106(2) continues to name it alongside §14(1).
+private def waqfJointBoardReference : RefFlag where
+  citing := [(20261208, true)]
+  target := [(20131101, false), (20131031, true)]
+
+theorem waqf_common_board_cites_removed_composition_subsection :
+    waqfJointBoardReference.certified 20261208 = true := by decide
 
 private inductive Definition where
   | collector | affectedFamily | majorAirport | leasedAirport
@@ -255,6 +293,25 @@ theorem ravi_beas_report_extension_postdates_previous_deadline :
     raviBeasOldEnd < raviBeasExtensionDated ∧ raviBeasExtensionDated < raviBeasExtensionUploaded ∧
       substituteDeadline raviBeasOldEnd raviBeasOldEnd raviBeasNewEnd = some raviBeasNewEnd := by decide
 
+-- S.O. 2184(E) lists these complete sections of Act 12 of 2022. Partially commenced sections are separate.
+private def accountingNoticeFullSections : List (Nat × Nat) :=
+  [(1, 15), (17, 19), (24, 24), (28, 35), (38, 50), (52, 54), (59, 59), (63, 71),
+    (74, 83), (85, 87), (92, 92), (96, 104)]
+
+private def accountingNoticeCommencesWhole (sectionNumber : Nat) : Bool :=
+  accountingNoticeFullSections.any fun interval => decide (interval.1 ≤ sectionNumber ∧ sectionNumber ≤ interval.2)
+
+private def accountingNoticePartSections : List Nat := [16, 36, 37, 51, 84]
+
+-- Each pair gives the regulation-making amendment and the amendment that supplies §21(9).
+private def accountingDisclosureAmendments : List (Nat × Nat) := [(35, 21), (71, 56), (104, 89)]
+
+theorem accounting_disclosure_entries_commenced_without_their_targets :
+    accountingDisclosureAmendments.map (fun (power, target) =>
+      (accountingNoticeCommencesWhole power,
+        accountingNoticeCommencesWhole target || accountingNoticePartSections.contains target)) =
+      [(true, false), (true, false), (true, false)] := by decide
+
 -- The Ministry's chronology and the final Act's commencement and savings clauses.
 private def securitiesSecondOrdinanceLapsed : Date := 20140116
 private def securitiesThirdOrdinanceIssued : Date := 20140328
@@ -295,7 +352,12 @@ theorem tarsem_holding_restores_the_three_recorded_benefits :
 #print axioms rajasthan_vat_reopening_list_keeps_two_stale_addresses
 #print axioms parishad_regulation_references_miss_staff_and_experts
 #print axioms up_rent_rule_entries_miss_their_statutory_subjects
+#print axioms jk_agrarian_ceiling_exception_cites_omitted_clause
+#print axioms jk_water_restoration_rule_cites_absent_subsection
 #print axioms municipal_fund_refers_to_removed_subdivision
+#print axioms fema_capital_account_definition_cites_omitted_subsection
+#print axioms delhi_compounding_clause_cites_omitted_subsection
+#print axioms waqf_common_board_cites_removed_composition_subsection
 #print axioms copied_collector_clause_keeps_old_label_but_changes_meaning
 #print axioms airport_major_airport_pointer_resolves_to_leased_airport
 #print axioms mineral_foundation_reference_names_amending_act
@@ -307,6 +369,7 @@ theorem tarsem_holding_restores_the_three_recorded_benefits :
 #print axioms jute_successive_orders_target_different_text_states
 #print axioms sea_cargo_corrigendum_changes_replacement_target
 #print axioms ravi_beas_report_extension_postdates_previous_deadline
+#print axioms accounting_disclosure_entries_commenced_without_their_targets
 #print axioms securities_intervals_between_instruments
 #print axioms tarsem_holding_restores_the_three_recorded_benefits
 
