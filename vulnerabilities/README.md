@@ -90,6 +90,8 @@ The [BIS conformity orders audit](BIS-CONFORMITY-ORDERS-AUDIT.md) checks applian
 
 The [Competition Act procedure audit](COMPETITION-PROCEDURE-AUDIT.md) checks merger review clocks, forms and fees, the settlement and commitment procedures, and the Commission's published filing guidance. It adds nineteen findings with [Lean proofs](lean/IndiaCompetitionProcedure.lean).
 
+The [insurance law rollout audit](INSURANCE-LAW-TRANSITION-AUDIT.md) checks ownership and reinsurance thresholds, filing and intermediary registration, adjudication, and policyholder complaints. It adds nineteen findings with [Lean proofs](lean/IndiaInsuranceLawTransition.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
