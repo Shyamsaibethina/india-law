@@ -62,6 +62,8 @@ The [oilfields transition audit](OILFIELDS-TRANSITION-AUDIT.md) checks the 2025 
 
 The [mediation rollout audit](MEDIATION-ROLLOUT-AUDIT.md) checks the staggered commencement of the Mediation and MSMED Acts, dependent amendments and Bihar's 2026 Facilitation Council rules. It adds thirteen findings with [Lean proofs](lean/IndiaMediationRollout.lean).
 
+The [data protection rollout audit](DATA-PROTECTION-ROLLOUT-AUDIT.md) checks the phased DPDP Act and Rules, Consent Manager procedure, and RTI and state-programme references. It adds twelve findings with [Lean proofs](lean/IndiaDataProtectionRollout.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
