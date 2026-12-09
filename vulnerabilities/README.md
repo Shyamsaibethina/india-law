@@ -70,6 +70,8 @@ The [insolvency rollout audit](INSOLVENCY-ROLLOUT-AUDIT.md) checks the 2026 Code
 
 The [water pollution rollout audit](WATER-POLLUTION-ROLLOUT-AUDIT.md) checks state adoption of the 2024 amendment, the consent and adjudication instruments, and the Environmental Protection Fund rules. It adds thirteen findings with [Lean proofs](lean/IndiaWaterPollutionRollout.lean).
 
+The [biological diversity rollout audit](BIOLOGICAL-DIVERSITY-ROLLOUT-AUDIT.md) checks commencement, State Board appointments, public filing forms, and adjudication and appeal provisions. It adds thirteen findings with [Lean proofs](lean/IndiaBiologicalDiversityRollout.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
