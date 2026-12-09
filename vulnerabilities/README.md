@@ -4,6 +4,8 @@ A reference audit of the 455 Act folders at [`758a0a0`](https://github.com/lexif
 
 The [expanded audit](EXPANDED-AUDIT.md) adds checks across the Constitution, central and state legislation, gazettes, union territories and regulators. It records the detector coverage, additional source-verified cases and their [Lean proofs](lean/IndiaExpanded.lean).
 
+The [continuing audit](CONTINUING-AUDIT.md) tracks unresolved detector flags, checks publisher records beyond the pinned Git corpus, and records further source-verified cases with [Lean proofs](lean/IndiaContinuation.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
