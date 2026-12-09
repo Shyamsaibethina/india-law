@@ -16,6 +16,8 @@ The [amendment review](AMENDMENT-REVIEW.md) checks omissions in the 2026 Union J
 
 The [state and territory amendment review](STATE-AMENDMENT-REVIEW.md) checks ten enacted Gazettes for omissions, appeal deadlines and earlier code names. It adds eight findings with [Lean proofs](lean/IndiaStateAmendmentReview.lean).
 
+The [regional amendment review](REGIONAL-AMENDMENT-REVIEW.md) checks six further enacted state schedules, traces amendments into rules and compares the Rajasthan Gazette's two language versions. It adds eight findings with [Lean proofs](lean/IndiaRegionalAmendmentReview.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
