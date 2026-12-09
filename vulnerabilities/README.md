@@ -30,6 +30,8 @@ The [Uttarakhand 2026 audit](UTTARAKHAND-2026-AUDIT.md) checks the seven Jan Vis
 
 The [Uttar Pradesh 2026 audit](UTTAR-PRADESH-2026-AUDIT.md) checks legal metrology, industrial area building regulations, the shops amendment and four final labour rulebooks. It adds eighteen findings with [Lean proofs](lean/IndiaUttarPradesh2026Audit.lean).
 
+The [state metrology and repeal audit](METROLOGY-AND-REPEAL-2026-AUDIT.md) adds ten findings with [Lean proofs](lean/IndiaMetrologyRepeal2026Audit.lean) for Bihar, Tamil Nadu and Rajasthan. It also checks 428 Tamil Nadu repeal entries against 5,006 Gazette texts.
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
