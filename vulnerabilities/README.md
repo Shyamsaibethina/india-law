@@ -40,6 +40,8 @@ The [Chhattisgarh Jan Vishwas audit](CHHATTISGARH-JAN-VISHWAS-2025-AUDIT.md) ind
 
 The [Bihar and Chhattisgarh Ease of Doing Business audit](STATE-EASE-OF-DOING-BUSINESS-2026-AUDIT.md) checks both Acts, their schedules and Bihar's three implementing notifications. It adds twelve findings with [Lean proofs](lean/IndiaStateEaseOfDoingBusiness2026.lean).
 
+The [Odisha apartment registration and repeal audit](ODISHA-APARTMENT-REGISTRATION-2026-AUDIT.md) checks the Apartment Act, final forms, stamp amendment, registration procedure and profession-tax repeal. It adds ten findings with [Lean proofs](lean/IndiaOdishaApartmentRegistration2026.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
