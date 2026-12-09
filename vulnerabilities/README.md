@@ -72,6 +72,8 @@ The [water pollution rollout audit](WATER-POLLUTION-ROLLOUT-AUDIT.md) checks sta
 
 The [biological diversity rollout audit](BIOLOGICAL-DIVERSITY-ROLLOUT-AUDIT.md) checks commencement, State Board appointments, public filing forms, and adjudication and appeal provisions. It adds thirteen findings with [Lean proofs](lean/IndiaBiologicalDiversityRollout.lean).
 
+The [mutual funds rollout audit](MUTUAL-FUNDS-ROLLOUT-AUDIT.md) checks SEBI’s regulation and circular references, staggered dates, investment and disclosure thresholds, and the advertisement code transfer. It adds thirteen findings with [Lean proofs](lean/IndiaMutualFundsRollout.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
