@@ -60,6 +60,8 @@ The [civil aviation transition audit](CIVIL-AVIATION-TRANSITION-AUDIT.md) checks
 
 The [oilfields transition audit](OILFIELDS-TRANSITION-AUDIT.md) checks the 2025 amendment, petroleum lease rules and forms, and 2026 royalty and adjudication notices. It adds twelve findings with [Lean proofs](lean/IndiaOilfieldsTransition.lean).
 
+The [mediation rollout audit](MEDIATION-ROLLOUT-AUDIT.md) checks the staggered commencement of the Mediation and MSMED Acts, dependent amendments and Bihar's 2026 Facilitation Council rules. It adds thirteen findings with [Lean proofs](lean/IndiaMediationRollout.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
