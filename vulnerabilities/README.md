@@ -46,6 +46,8 @@ The [Union Jan Vishwas commencement and enforcement audit](UNION-JAN-VISHWAS-TRA
 
 The [2023 Union Jan Vishwas rollout audit](UNION-JAN-VISHWAS-2023-ROLLOUT-AUDIT.md) locates appointments for all 42 earlier schedule entries and compares the 12 Acts shared with the 2026 schedule. It adds seven findings with [Lean proofs](lean/IndiaUnionJanVishwasRollout2023.lean).
 
+The [2023 Union Jan Vishwas omissions audit](UNION-JAN-VISHWAS-2023-REFERENCES-AUDIT.md) indexes 70 deleted units and checks surviving references, penalty scope and transition dates. It adds seven findings with [Lean proofs](lean/IndiaUnionJanVishwasReferences2023.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
