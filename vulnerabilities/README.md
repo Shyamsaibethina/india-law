@@ -24,6 +24,8 @@ The [Maharashtra labour rules review](MAHARASHTRA-LABOUR-RULES.md) compares thre
 
 The [Bihar labour rules review](BIHAR-LABOUR-RULES.md) checks four final rulebooks, Hindi and English wage schedules, and later registration and inspection notices. It adds seventeen findings with [Lean proofs](lean/IndiaBiharLabourRules.lean).
 
+The [Gujarat 2026 audit](GUJARAT-2026-AUDIT.md) screens all 398 sections of the enacted Uniform Civil Code and selected business, education, public services, fire-safety and planning instruments. It adds thirteen findings with [Lean proofs](lean/IndiaGujarat2026Audit.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
