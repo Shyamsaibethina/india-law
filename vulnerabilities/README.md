@@ -36,6 +36,8 @@ The [Rajasthan Jan Vishwas audit](RAJASTHAN-JAN-VISHWAS-2026-AUDIT.md) compares 
 
 The [Odisha Jan Vishwas audit](ODISHA-JAN-VISHWAS-2026-AUDIT.md) indexes 48 entries across the ordinance and both Acts and checks the related shops amendment. It adds eleven findings with [Lean proofs](lean/IndiaOdishaJanVishwas2026.lean).
 
+The [Chhattisgarh Jan Vishwas audit](CHHATTISGARH-JAN-VISHWAS-2025-AUDIT.md) indexes all 22 schedule entries across the two Acts and checks the later departmental allocation. It adds nine findings with [Lean proofs](lean/IndiaChhattisgarhJanVishwas2025.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
