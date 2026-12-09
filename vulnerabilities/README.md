@@ -100,6 +100,8 @@ The [food-safety licensing audit](FOOD-SAFETY-LICENSING-AUDIT.md) checks suspens
 
 The [food-safety enforcement audit](FOOD-SAFETY-ENFORCEMENT-AUDIT.md) checks adjudication and laboratory appeals, import review, laboratory registration, and state dairy orders. It adds twenty-seven findings with [Lean proofs](lean/IndiaFoodSafetyEnforcement.lean).
 
+The [medical-products regulation audit](MEDICAL-PRODUCTS-REGULATION-AUDIT.md) checks statutory penalties, compounding, debarment, device permissions, testing fees and cosmetics registration. It adds twenty-seven findings with [Lean proofs](lean/IndiaMedicalProductsRegulation.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
