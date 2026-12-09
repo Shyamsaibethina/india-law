@@ -28,6 +28,8 @@ The [Gujarat 2026 audit](GUJARAT-2026-AUDIT.md) screens all 398 sections of the 
 
 The [Uttarakhand 2026 audit](UTTARAKHAND-2026-AUDIT.md) checks the seven Jan Vishwas schedule entries and the final wage and industrial relations rules and forms. It adds nineteen findings with [Lean proofs](lean/IndiaUttarakhand2026Audit.lean).
 
+The [Uttar Pradesh 2026 audit](UTTAR-PRADESH-2026-AUDIT.md) checks legal metrology, industrial area building regulations, the shops amendment and four final labour rulebooks. It adds eighteen findings with [Lean proofs](lean/IndiaUttarPradesh2026Audit.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)

@@ -20,6 +20,10 @@ FORM_HEADING = re.compile(
 )
 FORM_REF = re.compile(r"(?i)\bform\s*[-–—]?\s*" + FORM_LABEL)
 INDEXED_FORM_REF = re.compile(r"(?i:\bform)[ \t]*[-–—]?[ \t]*['‘“]?([A-Z]+)\b")
+INDEXED_SUFFIXED_FORM_REF = re.compile(
+    r"(?i:\bform)(?:[ \t]*[-–—][ \t]*|[ \t]+)['‘“]?"
+    r"([A-Z]+(?:[ \t]*\([A-Z]\))?|\d+(?:[A-Z]|[ \t]*\([A-Z]\))?)(?!\w)"
+)
 RULE_REF = re.compile(r"(?i)(?<![\w-])rules?\s*[-–—]?\s*(\d{1,3})\b(?:[ \t]*\(\s*([0-9]+)\s*\))?")
 SUBSECTION_REF = re.compile(
     r"(?i)\bsub\s*[-–]?\s*section\s*\(\s*(\d+)\s*\)"
@@ -107,7 +111,9 @@ def scan(entry, pdf_dir, code_dir, index_path=None):
             index_path, pages, offsets, first, forms_start, last, rule_count
         )
         forms_offset = form_headings[0][1]
-        form_reference = INDEXED_FORM_REF
+        form_reference = INDEXED_SUFFIXED_FORM_REF if any(
+            name[0].isdigit() or "(" in name for name, _, _ in form_headings
+        ) else INDEXED_FORM_REF
     else:
         forms_offset = offsets[forms_start - first]
         if entry.get("forms_share_page") == "yes":
