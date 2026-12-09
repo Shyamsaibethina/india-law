@@ -82,6 +82,8 @@ The [railway administration audit](RAILWAY-ADMINISTRATION-AUDIT.md) checks refun
 
 The [Waqf implementation audit](WAQF-IMPLEMENTATION-AUDIT.md) checks portal filing and registration, accounts and audit notices, the consolidated appeal provisions, and published Maharashtra and Uttarakhand rules. It adds twenty-two findings with [Lean proofs](lean/IndiaWaqfImplementation.lean).
 
+The [electricity captive-access audit](ELECTRICITY-CAPTIVE-ACCESS-AUDIT.md) checks captive status and surcharge rules, verification transitions, green open-access eligibility, and Gujarat banking calculations and filings. It adds twenty findings with [Lean proofs](lean/IndiaElectricityCaptiveAccess.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
