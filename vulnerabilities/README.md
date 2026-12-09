@@ -74,6 +74,8 @@ The [biological diversity rollout audit](BIOLOGICAL-DIVERSITY-ROLLOUT-AUDIT.md) 
 
 The [mutual funds rollout audit](MUTUAL-FUNDS-ROLLOUT-AUDIT.md) checks SEBI’s regulation and circular references, staggered dates, investment and disclosure thresholds, and the advertisement code transfer. It adds thirteen findings with [Lean proofs](lean/IndiaMutualFundsRollout.lean).
 
+The [tribunals reforms audit](TRIBUNALS-REFORMS-AUDIT.md) checks appointment and inquiry clocks, recruitment and tenure savings, and the consequential amendments to tribunal legislation. It adds twelve findings with [Lean proofs](lean/IndiaTribunalsReforms.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
