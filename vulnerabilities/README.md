@@ -32,6 +32,8 @@ The [Uttar Pradesh 2026 audit](UTTAR-PRADESH-2026-AUDIT.md) checks legal metrolo
 
 The [state metrology and repeal audit](METROLOGY-AND-REPEAL-2026-AUDIT.md) adds ten findings with [Lean proofs](lean/IndiaMetrologyRepeal2026Audit.lean) for Bihar, Tamil Nadu and Rajasthan. It also checks 428 Tamil Nadu repeal entries against 5,006 Gazette texts.
 
+The [Rajasthan Jan Vishwas audit](RAJASTHAN-JAN-VISHWAS-2026-AUDIT.md) compares all 11 entries in the 2026 Act and the earlier ordinance in both published languages. It adds nine findings with [Lean proofs](lean/IndiaRajasthanJanVishwas2026.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
