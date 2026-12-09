@@ -76,6 +76,8 @@ The [mutual funds rollout audit](MUTUAL-FUNDS-ROLLOUT-AUDIT.md) checks SEBI’s 
 
 The [tribunals reforms audit](TRIBUNALS-REFORMS-AUDIT.md) checks appointment and inquiry clocks, recruitment and tenure savings, and the consequential amendments to tribunal legislation. It adds twelve findings with [Lean proofs](lean/IndiaTribunalsReforms.lean).
 
+The [GST Appellate Tribunal audit](GSTAT-ROLLOUT-AUDIT.md) checks appeal deadlines, bench jurisdiction, the recruitment amendment, and the filing rules and forms against published implementation records. It adds fourteen findings with [Lean proofs](lean/IndiaGstatRollout.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
