@@ -78,6 +78,8 @@ The [tribunals reforms audit](TRIBUNALS-REFORMS-AUDIT.md) checks appointment and
 
 The [GST Appellate Tribunal audit](GSTAT-ROLLOUT-AUDIT.md) checks appeal deadlines, bench jurisdiction, the recruitment amendment, and the filing rules and forms against published implementation records. It adds fourteen findings with [Lean proofs](lean/IndiaGstatRollout.lean).
 
+The [railway administration audit](RAILWAY-ADMINISTRATION-AUDIT.md) checks refund guidance and commencement, station penalty collection, and Claims Tribunal procedure and appointments. It adds thirteen findings with [Lean proofs](lean/IndiaRailwayAdministration.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
