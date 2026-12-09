@@ -92,6 +92,8 @@ The [Competition Act procedure audit](COMPETITION-PROCEDURE-AUDIT.md) checks mer
 
 The [insurance law rollout audit](INSURANCE-LAW-TRANSITION-AUDIT.md) checks ownership and reinsurance thresholds, filing and intermediary registration, adjudication, and policyholder complaints. It adds nineteen findings with [Lean proofs](lean/IndiaInsuranceLawTransition.lean).
 
+The [consumer commission procedure audit](CONSUMER-COMMISSION-PROCEDURE-AUDIT.md) checks case admission, filings, fees, appeals, mediation refunds, and public guidance for consumer commissions. It adds twenty findings with [Lean proofs](lean/IndiaConsumerCommissionProcedure.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
