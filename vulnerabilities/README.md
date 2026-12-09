@@ -18,6 +18,8 @@ The [state and territory amendment review](STATE-AMENDMENT-REVIEW.md) checks ten
 
 The [regional amendment review](REGIONAL-AMENDMENT-REVIEW.md) checks six further enacted state schedules, traces amendments into rules and compares the Rajasthan Gazette's two language versions. It adds eight findings with [Lean proofs](lean/IndiaRegionalAmendmentReview.lean).
 
+The [decriminalisation review](DECRIMINALISATION-REVIEW.md) checks enacted changes in Karnataka, Madhya Pradesh and Sikkim. It adds nine findings with [Lean proofs](lean/IndiaDecriminalisationReview.lean), including a renumbered municipal penalty column and retained procedural powers.
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
