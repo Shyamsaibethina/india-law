@@ -156,7 +156,7 @@ The [banking company-law and evidence audit](BANKING-COMPANY-REFERENCES-AUDIT.md
 
 The [evidence and limitation reference audit](EVIDENCE-LIMITATION-REFERENCES-AUDIT.md) follows repealed evidence and limitation statutes across 62 official section records, including state deadline rules and publication discrepancies. It adds 51 findings and checks with [Lean proofs](lean/IndiaEvidenceLimitation.lean).
 
-The [banking evidence and limitation reference audit](EVIDENCE-LIMITATION-REFERENCES-AUDIT.md) follows the two repealed statutes across 62 catalogue records and adds 51 findings and checks with [Lean proofs](lean/IndiaEvidenceLimitation.lean).
+The [Gazette and regulatory evidence audit](GAZETTE-EVIDENCE-LIMITATION-AUDIT.md) follows 52 additional corpus records to their published sources, including maritime litigation rules, Karnataka depositor protection and IBBI regulations. It adds 50 findings and checks with [Lean proofs](lean/IndiaGazetteEvidenceLimitation.lean).
 
 ## Findings
 
