@@ -162,6 +162,8 @@ The [Act attribution audit](ACT-BOUNDARIES-AUDIT.md) screens 36,236 Act and amen
 
 The [Jammu and Kashmir and Ladakh adaptation audit](TERRITORIAL-ADAPTATIONS-AUDIT.md) checks twelve orders and four corrigenda against principal Acts and later instruments. Its eighteen findings and checks include missing Panchayati Raj and societies references, bilingual discrepancies, and pharmacy registration transitions. [Lean proofs](lean/IndiaTerritorialAdaptations.lean)
 
+The [December 2026 territorial Jan Vishwas audit](TERRITORIAL-JAN-VISHWAS-2026-AUDIT.md) indexes all 62 entries across four Union territory regulations. It records sixteen findings and checks on penalty revision, cross-references, adjudication, appeals and savings. [Lean proofs](lean/IndiaTerritorialJanVishwas2026.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
