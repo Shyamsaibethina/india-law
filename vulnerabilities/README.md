@@ -178,6 +178,8 @@ The [northern business approval audit](NORTH-RIGHT-TO-BUSINESS-AUDIT.md) compare
 
 The [public service delivery audit](PUBLIC-SERVICE-DELIVERY-AUDIT.md) checks Punjab, Haryana, and Chandigarh statutes, rules, and selected service schedules. It records forty-four findings and checks on deadlines, overlapping designations, automated appeals, and compensation. [Lean proofs](lean/IndiaPublicServiceDelivery.lean)
 
+The [waste management transition audit](WASTE-MANAGEMENT-TRANSITION-AUDIT.md) compares four Union rulesets and traces the Supreme Court's compensation and legacy-waste proceedings. It adds thirty-six findings and checks on dates, recycling certificates, population bands, printed forms and statutory references. [Lean proofs](lean/IndiaWasteManagement.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
