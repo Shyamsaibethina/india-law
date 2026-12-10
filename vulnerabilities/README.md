@@ -130,6 +130,8 @@ The [electricity consumer connections, billing and metering audit](ELECTRICITY-C
 
 The [secured-debt recovery and auctions audit](SECURED-DEBT-RECOVERY-AND-AUCTIONS-AUDIT.md) checks SARFAESI enforcement, auction notice and redemption timing, statutory payments, tribunal procedure and the November 2026 MPID priority reference. It adds forty-three findings with [Lean proofs](lean/IndiaSecuredDebtRecoveryAndAuctions.lean).
 
+The [motor-accident compensation audit](MOTOR-ACCIDENT-COMPENSATION-AUDIT.md) checks claims and police reporting, the August 2026 statutory amendments, hit-and-run forms, Fund accounting, cashless treatment, and the circulated interim-relief procedure. It adds forty-six findings with [Lean proofs](lean/IndiaMotorAccidentCompensation.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
