@@ -174,6 +174,8 @@ The [Assam Jan Vishwas audit](ASSAM-JAN-VISHWAS-2026-AUDIT.md) indexes all six e
 
 The [Delhi Jan Vishwas audit](DELHI-JAN-VISHWAS-2026-AUDIT.md) checks all eight entries, 63 English and 64 Hindi amendment directions, and the related electricity and accommodation instruments. It adds thirty-three findings and checks with [Lean proofs](lean/IndiaDelhiJanVishwas2026.lean).
 
+The [northern business approval audit](NORTH-RIGHT-TO-BUSINESS-AUDIT.md) compares Punjab’s Acts and forms, all 15 Chandigarh modifications, and Haryana’s 2026 Act and service table. It adds thirty-eight findings and checks on eligibility, approvals, fees, appeals, and regulatory boundaries. [Lean proofs](lean/IndiaNorthRightToBusiness.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
