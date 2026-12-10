@@ -170,6 +170,8 @@ The [territorial commencement and procedure audit](TERRITORIAL-COMMENCEMENT-AND-
 
 The [state fire legislation transitions audit](STATE-FIRE-TRANSITIONS-2026-AUDIT.md) covers Delhi, Chandigarh, Madhya Pradesh and Assam. It indexes 205 provisions and amendment instructions, six schedule entries and 25 forms, with twenty-four findings and checks on commencement, certificates and statutory addresses. [Lean proofs](lean/IndiaStateFireTransitions2026.lean)
 
+The [Assam Jan Vishwas audit](ASSAM-JAN-VISHWAS-2026-AUDIT.md) indexes all six entries and 21 amendment directions in Act XIII of 2026. It adds twenty-five findings and checks across school, university, planning, land and cinema law. [Lean proofs](lean/IndiaAssamJanVishwas2026.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
