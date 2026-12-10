@@ -128,6 +128,8 @@ The [groundwater permitting and dispute audit](GROUNDWATER-PERMITTING-AND-DISPUT
 
 The [electricity consumer connections, billing and metering audit](ELECTRICITY-CONSUMER-CONNECTIONS-AND-METERING-AUDIT.md) checks disconnection and arrears, distribution permits and meter testing, State complaints and cost treatment, and the November 2026 consumer-rule consultation. It adds forty-three findings with [Lean proofs](lean/IndiaElectricityConsumerConnectionsAndMetering.lean).
 
+The [secured-debt recovery and auctions audit](SECURED-DEBT-RECOVERY-AND-AUCTIONS-AUDIT.md) checks SARFAESI enforcement, auction notice and redemption timing, statutory payments, tribunal procedure and the November 2026 MPID priority reference. It adds forty-three findings with [Lean proofs](lean/IndiaSecuredDebtRecoveryAndAuctions.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
