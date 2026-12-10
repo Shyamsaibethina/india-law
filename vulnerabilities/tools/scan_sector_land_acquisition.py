@@ -17,12 +17,12 @@ SECTOR_LEGACY_TITLES = re.compile(
 )
 
 
-def scan(corpus, shared, catalogue, documents, data, output):
+def scan(corpus, shared, catalogue, documents, data, output, pattern=SECTOR_LEGACY_TITLES):
     selected, coverage = collect_sources(documents, data / "sources.csv")
     anchors = list(check_anchors(selected, data / "source-checklist.csv"))
     units = list(labelled_units(selected, data / "labelled-units.csv"))
-    counts, corpus_hits = screen_corpus(corpus, shared, set(), SECTOR_LEGACY_TITLES)
-    collections, catalogue_hits = screen_catalogue(catalogue, SECTOR_LEGACY_TITLES)
+    counts, corpus_hits = screen_corpus(corpus, shared, set(), pattern)
+    collections, catalogue_hits = screen_catalogue(catalogue, pattern)
 
     output.mkdir(parents=True, exist_ok=True)
     write_csv(output / "pdf-coverage.csv",

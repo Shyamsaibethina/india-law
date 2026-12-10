@@ -150,6 +150,8 @@ The [Uttar Pradesh and Rajasthan land-acquisition transition audit](NORTH-LAND-A
 
 The [sector-specific land acquisition audit](SECTOR-LAND-ACQUISITION-AUDIT.md) checks fragmentation, industrial, ropeway and roadside provisions across six acts in Maharashtra and Uttar Pradesh. It adds 74 findings and checks with [Lean proofs](lean/IndiaSectorLandAcquisition.lean).
 
+The [older company-law reference audit](LEGACY-COMPANY-REFERENCES-AUDIT.md) follows older company statutes through insurance, industrial management, state registration and savings clauses. It adds 45 findings and checks with [Lean proofs](lean/IndiaLegacyCompanies.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
