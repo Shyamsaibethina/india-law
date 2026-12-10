@@ -158,6 +158,8 @@ The [evidence and limitation reference audit](EVIDENCE-LIMITATION-REFERENCES-AUD
 
 The [Gazette and regulatory evidence audit](GAZETTE-EVIDENCE-LIMITATION-AUDIT.md) follows 52 additional corpus records to their published sources, including maritime litigation rules, Karnataka depositor protection and IBBI regulations. It adds 50 findings and checks with [Lean proofs](lean/IndiaGazetteEvidenceLimitation.lean).
 
+The [Act attribution audit](ACT-BOUNDARIES-AUDIT.md) screens 36,236 Act and amendment records for overlapping Gazette extracts. It records six additional Act boundaries, an incomplete historical transcription and a date discrepancy, with ten findings and checks and their [Lean proofs](lean/IndiaActBoundaries.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
