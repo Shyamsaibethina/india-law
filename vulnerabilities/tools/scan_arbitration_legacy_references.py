@@ -24,7 +24,7 @@ def excerpt(body, match):
     return " ".join(body[max(0, match.start() - 83):match.end() + 105].split())
 
 
-def screen_corpus(corpus, shared, seen_before):
+def screen_corpus(corpus, shared, seen_before, pattern=LEGACY_TITLE):
     sys.path.insert(0, str((shared / "ingest").resolve()))
     from textscan import is_law_file
 
@@ -40,14 +40,14 @@ def screen_corpus(corpus, shared, seen_before):
             counts[category] += 1
             body, _ = text_and_metadata(path.read_text(encoding="utf-8"))
             body = body.partition(EDITORIAL)[0]
-            matches = list(LEGACY_TITLE.finditer(body))
+            matches = list(pattern.finditer(body))
             if matches:
                 references.append((category, source, "yes" if source in seen_before else "no",
                                    len(matches), excerpt(body, matches[0])))
     return counts, references
 
 
-def screen_catalogue(catalogue):
+def screen_catalogue(catalogue, pattern=LEGACY_TITLE):
     seen_uuids = set()
     act_titles = {}
     references = []
@@ -81,7 +81,7 @@ def screen_catalogue(catalogue):
                 if not body:
                     continue
                 searchable += 1
-                matches = list(LEGACY_TITLE.finditer(body))
+                matches = list(pattern.finditer(body))
                 if matches:
                     references.append((act_id, section, uuid, len(matches), excerpt(body, matches[0])))
         if pages:

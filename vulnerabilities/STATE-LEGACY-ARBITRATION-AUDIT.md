@@ -442,6 +442,8 @@ The 70 entries include 2 drafting or implementation defects, 3 printed discrepan
 
 ## Coverage and reproduction
 
+The [land-acquisition transition follow-up](NORTH-LAND-ACQUISITION-TRANSITION-AUDIT.md) reviews the ten 1894 Act mentions across nine of the principal PDF pages.
+
 The pinned Git replay uses the Global Law inclusion predicate across 102,255 documents. The six principal publications supply 543 physical PDF pages for a separate screen of legacy arbitration, criminal, evidence, labour, revenue and land acquisition citations. There were 530 pages with searchable English after excluding watermark-only text. The principal screen recorded 50 mentions in 44 page-and-citation-family rows. The pinned title screen found 78 mentions across 41 documents. The title-search and PDF ledgers keep candidates distinct from the source-checked entries. The eight India Code catalogue items can be cross-referenced by UUID. [Earlier legacy reference audit](ARBITRATION-LEGACY-REFERENCES-AUDIT.md)
 
 The scope is the six principal publications and the cited comparisons. The audit records the literal statutory words, express savings and the proceedings decided by the cited courts. The Uttar Pradesh vehicle requisition rules under section 4(4) and the effects of any further repeal or territorial adaptation remain open source questions. The industrial analysis distinguishes the central Act named in the repeal from the Uttar Pradesh Act and leaves questions of conflict and particular pending cases to their applicable enactments and decisions.

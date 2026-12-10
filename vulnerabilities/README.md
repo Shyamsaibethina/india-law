@@ -146,6 +146,8 @@ The [1940 Arbitration Act reference audit](ARBITRATION-LEGACY-REFERENCES-AUDIT.m
 
 The [Uttar Pradesh and Rajasthan statutory arbitration audit](STATE-LEGACY-ARBITRATION-AUDIT.md) checks eight flagged sections and the associated municipal, debt recovery, industrial and betterment procedures. It adds 70 findings and checks with [Lean proofs](lean/IndiaStateLegacyArbitration.lean).
 
+The [Uttar Pradesh and Rajasthan land-acquisition transition audit](NORTH-LAND-ACQUISITION-TRANSITION-AUDIT.md) compares municipal and housing statutes, the Rajasthan substitution Gazette, the 2013 Act and case-specific outcomes. It adds 62 findings and checks with [Lean proofs](lean/IndiaNorthLandAcquisition.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
