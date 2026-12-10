@@ -106,6 +106,8 @@ The [bank nomination and deceased-claims audit](BANK-NOMINATION-AND-DECEASED-CLA
 
 The [government savings claims audit](GOVERNMENT-SAVINGS-CLAIMS-AUDIT.md) checks the separate small-savings rules, the 2026 Post Office Savings Bank manual and the current nomination and claim forms. It adds twenty-three findings with [Lean proofs](lean/IndiaGovernmentSavingsClaims.lean).
 
+The [postal service and claims audit](POSTAL-SERVICE-AND-CLAIMS-AUDIT.md) checks the Post Office Act, the amended compensation regulations and the published domestic, international and premium-service instructions. It adds twenty-one findings with [Lean proofs](lean/IndiaPostalServiceAndClaims.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
