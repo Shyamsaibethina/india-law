@@ -138,6 +138,8 @@ The [civil procedure and execution audit](CIVIL-PROCEDURE-AND-EXECUTION-AUDIT.md
 
 The [arbitration and award enforcement audit](ARBITRATION-AND-AWARD-ENFORCEMENT-AUDIT.md) checks territorial adaptations, repeal savings, appointment and award deadlines, court summaries and enforcement. It adds sixty-three findings with [Lean proofs](lean/IndiaArbitrationAndAwards.lean).
 
+The [state works-contract arbitration audit](STATE-WORKS-CONTRACT-ARBITRATION-AUDIT.md) checks the statutory tribunals, filing clocks, remedies and published cross-references in Bihar, Madhya Pradesh, Gujarat and Chhattisgarh. It adds sixty-seven findings with [Lean proofs](lean/IndiaStateWorksContractArbitration.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
