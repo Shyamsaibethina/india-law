@@ -126,6 +126,8 @@ The [wetlands management and review audit](WETLANDS-MANAGEMENT-AND-REVIEW-AUDIT.
 
 The [groundwater permitting and dispute audit](GROUNDWATER-PERMITTING-AND-DISPUTES-AUDIT.md) checks the November 2026 compensation scheme, central extraction permits and their amendments, and selected State Gazette and authorisation procedures. It adds thirty-nine findings with [Lean proofs](lean/IndiaGroundwaterPermittingAndDisputes.lean).
 
+The [electricity consumer connections, billing and metering audit](ELECTRICITY-CONSUMER-CONNECTIONS-AND-METERING-AUDIT.md) checks disconnection and arrears, distribution permits and meter testing, State complaints and cost treatment, and the November 2026 consumer-rule consultation. It adds forty-three findings with [Lean proofs](lean/IndiaElectricityConsumerConnectionsAndMetering.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
