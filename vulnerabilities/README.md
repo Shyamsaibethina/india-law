@@ -152,6 +152,8 @@ The [sector-specific land acquisition audit](SECTOR-LAND-ACQUISITION-AUDIT.md) c
 
 The [older company-law reference audit](LEGACY-COMPANY-REFERENCES-AUDIT.md) follows older company statutes through insurance, industrial management, state registration and savings clauses. It adds 45 findings and checks with [Lean proofs](lean/IndiaLegacyCompanies.lean).
 
+The [banking company-law and evidence audit](BANKING-COMPANY-REFERENCES-AUDIT.md) reviews 66 banking catalogue records, the RBI directions and the 2026 bankers’ books transition. It adds 48 findings and checks with [Lean proofs](lean/IndiaBankCompanyReferences.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
