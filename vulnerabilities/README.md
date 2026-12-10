@@ -134,6 +134,8 @@ The [motor-accident compensation audit](MOTOR-ACCIDENT-COMPENSATION-AUDIT.md) ch
 
 The [succession and probate audit](SUCCESSION-AND-PROBATE-AUDIT.md) checks the 2025 omissions, surviving representative-title rules, wills and evidence, Hindu intestate distribution, and selected Goa and Uttarakhand changes. It adds fifty-six findings with [Lean proofs](lean/IndiaSuccessionAndProbate.lean).
 
+The [civil procedure and execution audit](CIVIL-PROCEDURE-AND-EXECUTION-AUDIT.md) checks the 2025 postal substitutions, summons and interim orders, execution and court monitoring, and commercial procedure. It adds fifty-four findings with [Lean proofs](lean/IndiaCivilProcedureAndExecution.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
