@@ -166,6 +166,8 @@ The [December 2026 territorial Jan Vishwas audit](TERRITORIAL-JAN-VISHWAS-2026-A
 
 The [Lakshadweep marine fisheries audit](LAKSHADWEEP-MARINE-FISHERIES-2026-AUDIT.md) checks 27 sections, 15 rules, seven forms and eight notifications. It records sixteen findings and checks on disposal, adjudication, licensing, fee classes and commencement. [Lean proofs](lean/IndiaLakshadweepFisheries2026.lean)
 
+The [territorial commencement and procedure audit](TERRITORIAL-COMMENCEMENT-AND-PROCEDURE-2026-AUDIT.md) checks 320 sections, 118 rules and 37 forms. It records twenty-two findings and checks on appointment dates, savings, procedures, fees and statutory references in Lakshadweep and the other reviewed Union territories. [Lean proofs](lean/IndiaTerritorialCommencement2026.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
