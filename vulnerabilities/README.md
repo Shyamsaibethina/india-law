@@ -184,6 +184,8 @@ The [e-waste and battery audit](ELECTRONIC-AND-BATTERY-WASTE-AUDIT.md) compares 
 
 The [plastic waste and packaging audit](PLASTIC-PACKAGING-AUDIT.md) checks the Union's amendment sequence, Schedule II, related food-packaging rules and signed regulator records. It adds fifty-one findings and checks on statutory references, category targets, authority and filing dates. [Lean proofs](lean/IndiaPlasticPackaging.lean)
 
+The [end-of-life vehicle audit](END-OF-LIFE-VEHICLES-AUDIT.md) compares environmental producer duties, facility registration, vehicle testing and related court records. It adds fifty-one findings and checks on steel targets, statutory addresses, certificate terms and the November 2026 amendment. [Lean proofs](lean/IndiaEndOfLifeVehicles.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
