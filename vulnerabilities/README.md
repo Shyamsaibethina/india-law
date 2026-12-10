@@ -140,6 +140,8 @@ The [arbitration and award enforcement audit](ARBITRATION-AND-AWARD-ENFORCEMENT-
 
 The [state works-contract arbitration audit](STATE-WORKS-CONTRACT-ARBITRATION-AUDIT.md) checks the statutory tribunals, filing clocks, remedies and published cross-references in Bihar, Madhya Pradesh, Gujarat and Chhattisgarh. It adds sixty-seven findings with [Lean proofs](lean/IndiaStateWorksContractArbitration.lean).
 
+The [Gujarat criminal-code transition audit](GUJARAT-CRIMINAL-CODE-TRANSITION-AUDIT.md) checks the November 2026 court notices against the earlier manuals, central commencement rules and printed court forms. It adds fifty-eight findings and checks with [Lean proofs](lean/IndiaGujaratCriminalCodeTransition.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
