@@ -1,4 +1,4 @@
-"""Screen the pinned Kerala Acts catalogue using the Global Law text detectors."""
+"""Screen a pinned state Acts catalogue using the Global Law text detectors."""
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -21,8 +21,7 @@ from scan_snapshot import TREES
 LEGAL_WORD = re.compile(r"\b(?:section|subsection|clause|enact|enacted|government|schedule|shall|provided)\b", re.I)
 
 
-def extract_documents(documents, manifest, corpus):
-    statutes = corpus / "states/kerala/acts"
+def extract_documents(documents, manifest, statutes):
     statutes.mkdir(parents=True, exist_ok=True)
     logging.getLogger("pypdf").setLevel(logging.ERROR)
 
@@ -51,17 +50,19 @@ def extract_documents(documents, manifest, corpus):
         return list(pool.map(extract, manifest))
 
 
-def scan(documents, data, shared, output):
+def scan(documents, data, shared, output, state="kerala"):
+    if not re.fullmatch(r"[a-z]+(?:-[a-z]+)*", state):
+        raise ValueError(f"Invalid state directory name {state!r}")
     output.mkdir(parents=True, exist_ok=True)
     corpus = output / "extracted-sources"
     for tree in TREES:
         (corpus / tree).mkdir(parents=True, exist_ok=True)
-    statutes = corpus / "states/kerala/acts"
+    statutes = corpus / "states" / state / "acts"
     if statutes.is_dir() and any(statutes.iterdir()):
         raise ValueError("Use a fresh output directory for each replay")
 
     catalogue = csv_records(data / "catalogue-sources.csv")
-    profiles = extract_documents(documents, catalogue, corpus)
+    profiles = extract_documents(documents, catalogue, statutes)
     write_csv(output / "catalogue-pdf-coverage.csv",
               ("filename", "title", "source_url", "status", "pdf_page_count", "searchable_page_count"), profiles)
     run = subprocess.run(
@@ -81,4 +82,5 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("documents", "data", "shared", "output"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--state", default="kerala", help="state directory name (default: kerala)")
     scan(**vars(parser.parse_args()))

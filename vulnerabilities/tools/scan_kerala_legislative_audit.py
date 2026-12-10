@@ -18,10 +18,10 @@ REPEAL_SCHEDULES = (
 BILL = "kerala-repealing-saving-bill-2026.pdf"
 
 
-def checked_dates(corpus, checklist):
+def checked_dates(corpus, checklist, prefix="states/kerala/gazette/"):
     for row in csv_records(checklist):
         file = row["source"]
-        if not file.startswith("states/kerala/gazette/") or ".." in Path(file).parts:
+        if not file.startswith(prefix) or ".." in Path(file).parts:
             raise ValueError(f"Unexpected Gazette input {file}")
         body, metadata = text_and_metadata((corpus / file).read_text(encoding="utf-8"))
         fields = dict(META_FIELD.findall(metadata))

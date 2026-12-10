@@ -190,6 +190,8 @@ The [waste-tyre, used-oil and non-ferrous scrap audit](TYRE-USED-OIL-AND-METAL-A
 
 The [Kerala legislative audit](KERALA-LEGISLATIVE-AUDIT.md) adds a reproducible screen of 354 Kerala catalogue PDFs and thirty-nine findings and checks. It traces the building-tax commencement and bilingual wording, repeal schedules, electricity duty and the 2026 fiscal proposal. [Lean proofs](lean/IndiaKeralaLegislativeAudit.lean)
 
+The [Karnataka services and governance audit](KARNATAKA-SERVICES-AND-GOVERNANCE-AUDIT.md) screens 366 catalogue PDFs and adds forty-five findings and checks. It compares the Sakala amendment and grievance notifications, the Bengaluru governance amendment sequence, and draft and final advertisement rules. [Lean proofs](lean/IndiaKarnatakaServicesAndGovernance.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
