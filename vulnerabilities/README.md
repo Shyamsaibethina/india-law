@@ -116,6 +116,8 @@ The [central public procurement and remedies audit](PUBLIC-PROCUREMENT-AND-REMED
 
 The [state procurement and tender appeals audit](STATE-PROCUREMENT-AND-TENDER-APPEALS-AUDIT.md) checks the appeal process, preference and exemption notices, and tender deadlines in Rajasthan, Assam, Tamil Nadu, Karnataka and Punjab. It adds twenty-seven findings with [Lean proofs](lean/IndiaStateProcurementAndTenderAppeals.lean).
 
+The [environmental clearance and coastal audit](ENVIRONMENTAL-CLEARANCE-AND-COASTAL-AUDIT.md) checks environmental appraisal, the 2026 standing bodies and mining thresholds, coastal plan approval, and successive Supreme Court orders. It adds twenty-seven findings with [Lean proofs](lean/IndiaEnvironmentalClearanceAndCoastal.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
