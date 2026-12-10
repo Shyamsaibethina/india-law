@@ -160,6 +160,8 @@ The [Gazette and regulatory evidence audit](GAZETTE-EVIDENCE-LIMITATION-AUDIT.md
 
 The [Act attribution audit](ACT-BOUNDARIES-AUDIT.md) screens 36,236 Act and amendment records for overlapping Gazette extracts. It records six additional Act boundaries, an incomplete historical transcription and a date discrepancy, with ten findings and checks and their [Lean proofs](lean/IndiaActBoundaries.lean).
 
+The [Jammu and Kashmir and Ladakh adaptation audit](TERRITORIAL-ADAPTATIONS-AUDIT.md) checks twelve orders and four corrigenda against principal Acts and later instruments. Its eighteen findings and checks include missing Panchayati Raj and societies references, bilingual discrepancies, and pharmacy registration transitions. [Lean proofs](lean/IndiaTerritorialAdaptations.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
