@@ -132,6 +132,8 @@ The [secured-debt recovery and auctions audit](SECURED-DEBT-RECOVERY-AND-AUCTION
 
 The [motor-accident compensation audit](MOTOR-ACCIDENT-COMPENSATION-AUDIT.md) checks claims and police reporting, the August 2026 statutory amendments, hit-and-run forms, Fund accounting, cashless treatment, and the circulated interim-relief procedure. It adds forty-six findings with [Lean proofs](lean/IndiaMotorAccidentCompensation.lean).
 
+The [succession and probate audit](SUCCESSION-AND-PROBATE-AUDIT.md) checks the 2025 omissions, surviving representative-title rules, wills and evidence, Hindu intestate distribution, and selected Goa and Uttarakhand changes. It adds fifty-six findings with [Lean proofs](lean/IndiaSuccessionAndProbate.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
