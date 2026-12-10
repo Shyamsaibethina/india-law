@@ -188,6 +188,8 @@ The [end-of-life vehicle audit](END-OF-LIFE-VEHICLES-AUDIT.md) compares environm
 
 The [waste-tyre, used-oil and non-ferrous scrap audit](TYRE-USED-OIL-AND-METAL-AUDIT.md) checks the Gazette amendment sequence, target schedules, signed return notices and related solid-waste rules. It adds fifty findings and checks, including a bilingual filing provision, conflicting minimum-content denominators and incorrect statutory references. [Lean proofs](lean/IndiaTyreUsedOilAndMetal.lean)
 
+The [Kerala legislative audit](KERALA-LEGISLATIVE-AUDIT.md) adds a reproducible screen of 354 Kerala catalogue PDFs and thirty-nine findings and checks. It traces the building-tax commencement and bilingual wording, repeal schedules, electricity duty and the 2026 fiscal proposal. [Lean proofs](lean/IndiaKeralaLegislativeAudit.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
