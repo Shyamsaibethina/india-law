@@ -196,7 +196,9 @@ The [West Bengal land and profession-tax audit](WEST-BENGAL-LAND-AND-TAX-AUDIT.m
 
 The [social security scheme corrections audit](SOCIAL-SECURITY-SCHEME-CORRECTIONS-AUDIT.md) compares three EPFO schemes with their corrigenda and adds fifteen findings and checks, including a gap at the four-month damages boundary and a correction to the appointment of wage-compounding officers. It also indexes 1,453 candidate corrigenda across the pinned Gazette and regulator records. [Lean proofs](lean/IndiaSocialSecuritySchemeCorrections.lean)
 
-The expanded audit comprises 98 documented passes with 2,524 findings and checks and 2,525 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The [Employees’ State Insurance rollout audit](ESI-REGULATIONS-ROLLOUT-AUDIT.md) indexes all 126 final regulation labels and 29 forms and compares them with the July draft. It adds eighteen findings and checks, including the skipped sub-regulation, bilingual vision thresholds, the adoption-age condition and the new deemed-claim procedure. [Lean proofs](lean/IndiaESIRegulationRollout.lean)
+
+The expanded audit comprises 99 documented passes with 2,542 findings and checks and 2,543 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
