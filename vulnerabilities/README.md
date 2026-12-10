@@ -144,6 +144,8 @@ The [Gujarat criminal-code transition audit](GUJARAT-CRIMINAL-CODE-TRANSITION-AU
 
 The [1940 Arbitration Act reference audit](ARBITRATION-LEGACY-REFERENCES-AUDIT.md) checks the earlier twelve-item source queue and additional university, compensation and territorial provisions. It adds 64 findings and checks with [Lean proofs](lean/IndiaArbitrationLegacyReferences.lean).
 
+The [Uttar Pradesh and Rajasthan statutory arbitration audit](STATE-LEGACY-ARBITRATION-AUDIT.md) checks eight flagged sections and the associated municipal, debt recovery, industrial and betterment procedures. It adds 70 findings and checks with [Lean proofs](lean/IndiaStateLegacyArbitration.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)

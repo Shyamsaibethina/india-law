@@ -402,6 +402,8 @@ The 64 entries include 10 drafting defects, 8 edition or publisher observations,
 
 ## Coverage and reproduction
 
+The [Uttar Pradesh and Rajasthan follow-up](STATE-LEGACY-ARBITRATION-AUDIT.md) verifies eight of the additional catalogue items against their primary publications.
+
 The case-insensitive old-title screen found 52 mentions across 42 documents in the pinned 102,255-document baseline. The four document paths beyond the earlier ledger include the Goa extension preamble, the Limitation Act schedule, the Pondicherry extension schedule and the Maharashtra Merged States Act schedule. The earlier arbitration audit already checks Limitation Act Article 119. The extension provisions are reviewed above. [Earlier arbitration audit](ARBITRATION-AND-AWARD-ENFORCEMENT-AUDIT.md)
 
 The separate India Code catalogue replay found 43 mentions in 41 records among 70,908 searchable section bodies. The catalogue is a captured set of publisher records with some overlapping jurisdiction collections collapsed by item UUID. The hit ledger includes state provisions that still need amendment and legal-effect review, including Uttar Pradesh municipal, requisition, public money and industrial-disputes provisions and the Rajasthan Urban Improvement Act. Source closure of the previous twelve entries covers the published words and selected express procedural checks. Case-specific construction, untouched amendments and judicial interpretation remain open research.
