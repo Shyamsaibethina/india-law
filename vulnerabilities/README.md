@@ -136,6 +136,8 @@ The [succession and probate audit](SUCCESSION-AND-PROBATE-AUDIT.md) checks the 2
 
 The [civil procedure and execution audit](CIVIL-PROCEDURE-AND-EXECUTION-AUDIT.md) checks the 2025 postal substitutions, summons and interim orders, execution and court monitoring, and commercial procedure. It adds fifty-four findings with [Lean proofs](lean/IndiaCivilProcedureAndExecution.lean).
 
+The [arbitration and award enforcement audit](ARBITRATION-AND-AWARD-ENFORCEMENT-AUDIT.md) checks territorial adaptations, repeal savings, appointment and award deadlines, court summaries and enforcement. It adds sixty-three findings with [Lean proofs](lean/IndiaArbitrationAndAwards.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
