@@ -172,6 +172,8 @@ The [state fire legislation transitions audit](STATE-FIRE-TRANSITIONS-2026-AUDIT
 
 The [Assam Jan Vishwas audit](ASSAM-JAN-VISHWAS-2026-AUDIT.md) indexes all six entries and 21 amendment directions in Act XIII of 2026. It adds twenty-five findings and checks across school, university, planning, land and cinema law. [Lean proofs](lean/IndiaAssamJanVishwas2026.lean)
 
+The [Delhi Jan Vishwas audit](DELHI-JAN-VISHWAS-2026-AUDIT.md) checks all eight entries, 63 English and 64 Hindi amendment directions, and the related electricity and accommodation instruments. It adds thirty-three findings and checks with [Lean proofs](lean/IndiaDelhiJanVishwas2026.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
