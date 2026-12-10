@@ -112,6 +112,8 @@ The [land acquisition and rehabilitation audit](LAND-ACQUISITION-AND-REHABILITAT
 
 The [state land acquisition variants audit](STATE-LAND-ACQUISITION-VARIANTS-AUDIT.md) checks Andhra Pradesh multipliers and consent rules, Gujarat and Telangana exemptions, and Tamil Nadu's revived acquisition laws. It adds nineteen findings with [Lean proofs](lean/IndiaStateLandAcquisitionVariants.lean).
 
+The [central public procurement and remedies audit](PUBLIC-PROCUREMENT-AND-REMEDIES-AUDIT.md) checks tender thresholds, overlapping purchase preferences, bidder review, and the 2026 wage, debarment and low-bid changes. It adds twenty-one findings with [Lean proofs](lean/IndiaPublicProcurementAndRemedies.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
