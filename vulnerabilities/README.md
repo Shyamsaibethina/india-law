@@ -200,7 +200,9 @@ The [Employees’ State Insurance rollout audit](ESI-REGULATIONS-ROLLOUT-AUDIT.m
 
 The [state Gazette authority audit](STATE-GAZETTE-AUTHORITY-AUDIT.md) resolves 1,194 previously unindexed recital citations in Haryana, Tamil Nadu and Punjab. It adds eighteen findings and checks, including a repeated Punjab exemption locator error, divergent Haryana spread-over limits, and Tamil Nadu's amended licensing periods. [Lean proofs](lean/IndiaStateGazetteAuthorities.lean)
 
-The expanded audit comprises 100 documented passes with 2,560 findings and checks and 2,561 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The [central Gazette authority audit](CENTRAL-GAZETTE-AUTHORITY-AUDIT.md) resolves 1,457 previously unindexed recital citations across four central Acts. Its 19 findings and checks include two wrong Act years in the Central Empowered Committee notices, an appointment date discrepancy, and different actors named in the Bureau of Indian Standards Act and the recruitment recitals. [Lean proofs](lean/IndiaCentralGazetteAuthorities.lean)
+
+The expanded audit comprises 101 documented passes with 2,579 findings and checks and 2,580 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
