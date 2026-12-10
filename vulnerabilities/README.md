@@ -164,6 +164,8 @@ The [Jammu and Kashmir and Ladakh adaptation audit](TERRITORIAL-ADAPTATIONS-AUDI
 
 The [December 2026 territorial Jan Vishwas audit](TERRITORIAL-JAN-VISHWAS-2026-AUDIT.md) indexes all 62 entries across four Union territory regulations. It records sixteen findings and checks on penalty revision, cross-references, adjudication, appeals and savings. [Lean proofs](lean/IndiaTerritorialJanVishwas2026.lean)
 
+The [Lakshadweep marine fisheries audit](LAKSHADWEEP-MARINE-FISHERIES-2026-AUDIT.md) checks 27 sections, 15 rules, seven forms and eight notifications. It records sixteen findings and checks on disposal, adjudication, licensing, fee classes and commencement. [Lean proofs](lean/IndiaLakshadweepFisheries2026.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
