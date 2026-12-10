@@ -142,6 +142,8 @@ The [state works-contract arbitration audit](STATE-WORKS-CONTRACT-ARBITRATION-AU
 
 The [Gujarat criminal-code transition audit](GUJARAT-CRIMINAL-CODE-TRANSITION-AUDIT.md) checks the November 2026 court notices against the earlier manuals, central commencement rules and printed court forms. It adds fifty-eight findings and checks with [Lean proofs](lean/IndiaGujaratCriminalCodeTransition.lean).
 
+The [1940 Arbitration Act reference audit](ARBITRATION-LEGACY-REFERENCES-AUDIT.md) checks the earlier twelve-item source queue and additional university, compensation and territorial provisions. It adds 64 findings and checks with [Lean proofs](lean/IndiaArbitrationLegacyReferences.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)

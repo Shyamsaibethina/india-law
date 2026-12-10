@@ -142,7 +142,7 @@ Section 9B(2) transfers a non-appeal proceeding about a section 9A(1) matter whe
 
 ### 23. The Special Court's ordinary appeal clock has its own condonation clause
 
-Section 10 identifies non-interlocutory judgments, decrees, sentences and orders for appeal to the Supreme Court. Its thirty-day period and sufficient-cause proviso are separate from the general section 34 grace limit. The court-published section 10 uses Act 10 of 1940. The pinned excerpt gives 19, which is treated here as a corpus-to-publication discrepancy. [Appeal order type](https://specialcourt-torts.gov.in/pdf/splctact.pdf#page=16)
+Section 10 identifies non-interlocutory judgments, decrees, sentences and orders for appeal to the Supreme Court. Its thirty-day period and sufficient-cause proviso are separate from the general section 34 grace limit. The court-published section 10 uses Act 10 of 1940. The pinned excerpt gives 19. The follow-up located the same number in India Code’s 15 December 2025 consolidation, establishing a difference between the two official editions. [Court-published section 10](https://specialcourt-torts.gov.in/pdf/splctact.pdf#page=16) · [1940 Act reference follow-up](ARBITRATION-LEGACY-REFERENCES-AUDIT.md)
 
 **Lean.** `securities_special_court_appeal_separates_order_type_and_condonation` models the order type and the stated sufficient-cause exception independently.
 
@@ -399,6 +399,8 @@ The same judgment gives the one-year disposal endeavour from service on the oppo
 **Lean.** `the_recorded_disposal_endeavour_uses_filing_when_the_courts_notice_is_late` compares the triggering events in the two disposal directions.
 
 ## Scope and reproduction
+
+Primary-source checks for the twelve pending entries in the original reference ledger are available in the [1940 Arbitration Act reference follow-up](ARBITRATION-LEGACY-REFERENCES-AUDIT.md).
 
 The pinned inventory screen searches 96,813 records. It records the first excerpt and occurrence count for each matched category in a document. The review ledger accounts for every document that matched the old Act title. Acknowledged controls include the repeal source itself, old Gazette records, the 2019 republication of the Specific Relief amendment, and the separate old and new case categories in the 2025 court classification. Exact-source review remains open for several university clauses and statutory exclusions.
 
