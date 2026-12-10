@@ -118,6 +118,8 @@ The [state procurement and tender appeals audit](STATE-PROCUREMENT-AND-TENDER-AP
 
 The [environmental clearance and coastal audit](ENVIRONMENTAL-CLEARANCE-AND-COASTAL-AUDIT.md) checks environmental appraisal, the 2026 standing bodies and mining thresholds, coastal plan approval, and successive Supreme Court orders. It adds twenty-seven findings with [Lean proofs](lean/IndiaEnvironmentalClearanceAndCoastal.lean).
 
+The [forest diversion and forest-rights audit](FOREST-DIVERSION-AND-RIGHTS-AUDIT.md) checks land classification, forest clearance and working permission, forest-rights appeals, relocation protections, and the 2025 and 2026 rule amendments. It adds thirty-four findings with [Lean proofs](lean/IndiaForestDiversionAndRights.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
