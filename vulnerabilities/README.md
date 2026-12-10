@@ -120,6 +120,8 @@ The [environmental clearance and coastal audit](ENVIRONMENTAL-CLEARANCE-AND-COAS
 
 The [forest diversion and forest-rights audit](FOREST-DIVERSION-AND-RIGHTS-AUDIT.md) checks land classification, forest clearance and working permission, forest-rights appeals, relocation protections, and the 2025 and 2026 rule amendments. It adds thirty-four findings with [Lean proofs](lean/IndiaForestDiversionAndRights.lean).
 
+The [wildlife permissions and Eco-Sensitive Zone audit](WILDLIFE-PERMISSIONS-AND-ECO-SENSITIVE-ZONES-AUDIT.md) checks protected-area permissions, court-ordered ESZ safeguards, and gaps in the 2023 and 2024 wildlife registration, licensing and trade procedures. It adds thirty-four findings with [Lean proofs](lean/IndiaWildlifePermissionsAndEcoSensitiveZones.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
