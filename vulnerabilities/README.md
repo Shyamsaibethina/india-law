@@ -192,6 +192,10 @@ The [Kerala legislative audit](KERALA-LEGISLATIVE-AUDIT.md) adds a reproducible 
 
 The [Karnataka services and governance audit](KARNATAKA-SERVICES-AND-GOVERNANCE-AUDIT.md) screens 366 catalogue PDFs and adds forty-five findings and checks. It compares the Sakala amendment and grievance notifications, the Bengaluru governance amendment sequence, and draft and final advertisement rules. [Lean proofs](lean/IndiaKarnatakaServicesAndGovernance.lean)
 
+The [West Bengal land and profession-tax audit](WEST-BENGAL-LAND-AND-TAX-AUDIT.md) covers 439 catalogue PDFs and adds ten findings and checks, including the retained Factories Act reference, duplicate salary-band label, and Gazette citation error. [Lean proofs](lean/IndiaWestBengalLandAndTax.lean)
+
+The expanded audit comprises 97 documented passes with 2,509 findings and checks and 2,510 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
