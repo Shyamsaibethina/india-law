@@ -110,6 +110,8 @@ The [postal service and claims audit](POSTAL-SERVICE-AND-CLAIMS-AUDIT.md) checks
 
 The [land acquisition and rehabilitation audit](LAND-ACQUISITION-AND-REHABILITATION-AUDIT.md) checks the central Act and rules, the current judicial readings and enacted amendments in Assam, Haryana and Maharashtra. It adds twenty-two findings with [Lean proofs](lean/IndiaLandAcquisitionAndRehabilitation.lean).
 
+The [state land acquisition variants audit](STATE-LAND-ACQUISITION-VARIANTS-AUDIT.md) checks Andhra Pradesh multipliers and consent rules, Gujarat and Telangana exemptions, and Tamil Nadu's revived acquisition laws. It adds nineteen findings with [Lean proofs](lean/IndiaStateLandAcquisitionVariants.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
