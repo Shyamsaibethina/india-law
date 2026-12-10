@@ -198,7 +198,9 @@ The [social security scheme corrections audit](SOCIAL-SECURITY-SCHEME-CORRECTION
 
 The [Employees’ State Insurance rollout audit](ESI-REGULATIONS-ROLLOUT-AUDIT.md) indexes all 126 final regulation labels and 29 forms and compares them with the July draft. It adds eighteen findings and checks, including the skipped sub-regulation, bilingual vision thresholds, the adoption-age condition and the new deemed-claim procedure. [Lean proofs](lean/IndiaESIRegulationRollout.lean)
 
-The expanded audit comprises 99 documented passes with 2,542 findings and checks and 2,543 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The [state Gazette authority audit](STATE-GAZETTE-AUTHORITY-AUDIT.md) resolves 1,194 previously unindexed recital citations in Haryana, Tamil Nadu and Punjab. It adds eighteen findings and checks, including a repeated Punjab exemption locator error, divergent Haryana spread-over limits, and Tamil Nadu's amended licensing periods. [Lean proofs](lean/IndiaStateGazetteAuthorities.lean)
+
+The expanded audit comprises 100 documented passes with 2,560 findings and checks and 2,561 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
