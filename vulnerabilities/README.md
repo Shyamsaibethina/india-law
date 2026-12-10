@@ -124,6 +124,8 @@ The [wildlife permissions and Eco-Sensitive Zone audit](WILDLIFE-PERMISSIONS-AND
 
 The [wetlands management and review audit](WETLANDS-MANAGEMENT-AND-REVIEW-AUDIT.md) checks statutory and court-ordered protection, the notification and grievance procedures, and conflicting language in selected State Gazettes. It adds thirty-six findings with [Lean proofs](lean/IndiaWetlandsManagementAndReview.lean).
 
+The [groundwater permitting and dispute audit](GROUNDWATER-PERMITTING-AND-DISPUTES-AUDIT.md) checks the November 2026 compensation scheme, central extraction permits and their amendments, and selected State Gazette and authorisation procedures. It adds thirty-nine findings with [Lean proofs](lean/IndiaGroundwaterPermittingAndDisputes.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
