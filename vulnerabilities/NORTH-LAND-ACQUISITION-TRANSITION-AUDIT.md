@@ -388,6 +388,8 @@ The 62 checks include 5 drafting defects or locator conflicts, 4 printed discrep
 
 ## Coverage and reproduction
 
+The [sector-specific follow-up](SECTOR-LAND-ACQUISITION-AUDIT.md) verifies twenty additional rows from the catalogue for six acts in Maharashtra and Uttar Pradesh.
+
 The nationwide replay screened 102,255 pinned Git records with the Global Law inclusion predicate. The exact title screen flagged 363 mentions in 209 Git documents. The official India Code cache supplied 70,908 searchable section records and 214 mentions in 180 records. The hit ledgers include historical, transitional and operative references as candidates. This pass verified the nine PDF pages and ten title mentions carried forward from the Uttar Pradesh and Rajasthan arbitration audit.
 
 The principal-source part of the audit covers the identified Uttar Pradesh and Rajasthan schemes and the cited judicial and statutory comparisons. The authoritative 1995 Gazette establishes the historic substitution. The Finance Act comparison uses a reported copy of section 25, alongside the separate judicial quotation. Legal effects of the competing clause labels and other Gazette amendments may require further source or case-specific review.
