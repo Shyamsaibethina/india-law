@@ -122,6 +122,8 @@ The [forest diversion and forest-rights audit](FOREST-DIVERSION-AND-RIGHTS-AUDIT
 
 The [wildlife permissions and Eco-Sensitive Zone audit](WILDLIFE-PERMISSIONS-AND-ECO-SENSITIVE-ZONES-AUDIT.md) checks protected-area permissions, court-ordered ESZ safeguards, and gaps in the 2023 and 2024 wildlife registration, licensing and trade procedures. It adds thirty-four findings with [Lean proofs](lean/IndiaWildlifePermissionsAndEcoSensitiveZones.lean).
 
+The [wetlands management and review audit](WETLANDS-MANAGEMENT-AND-REVIEW-AUDIT.md) checks statutory and court-ordered protection, the notification and grievance procedures, and conflicting language in selected State Gazettes. It adds thirty-six findings with [Lean proofs](lean/IndiaWetlandsManagementAndReview.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
