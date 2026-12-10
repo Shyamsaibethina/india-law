@@ -154,6 +154,10 @@ The [older company-law reference audit](LEGACY-COMPANY-REFERENCES-AUDIT.md) foll
 
 The [banking company-law and evidence audit](BANKING-COMPANY-REFERENCES-AUDIT.md) reviews 66 banking catalogue records, the RBI directions and the 2026 bankers’ books transition. It adds 48 findings and checks with [Lean proofs](lean/IndiaBankCompanyReferences.lean).
 
+The [evidence and limitation reference audit](EVIDENCE-LIMITATION-REFERENCES-AUDIT.md) follows repealed evidence and limitation statutes across 62 official section records, including state deadline rules and publication discrepancies. It adds 51 findings and checks with [Lean proofs](lean/IndiaEvidenceLimitation.lean).
+
+The [banking evidence and limitation reference audit](EVIDENCE-LIMITATION-REFERENCES-AUDIT.md) follows the two repealed statutes across 62 catalogue records and adds 51 findings and checks with [Lean proofs](lean/IndiaEvidenceLimitation.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
