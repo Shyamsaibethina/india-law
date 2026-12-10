@@ -168,6 +168,8 @@ The [Lakshadweep marine fisheries audit](LAKSHADWEEP-MARINE-FISHERIES-2026-AUDIT
 
 The [territorial commencement and procedure audit](TERRITORIAL-COMMENCEMENT-AND-PROCEDURE-2026-AUDIT.md) checks 320 sections, 118 rules and 37 forms. It records twenty-two findings and checks on appointment dates, savings, procedures, fees and statutory references in Lakshadweep and the other reviewed Union territories. [Lean proofs](lean/IndiaTerritorialCommencement2026.lean)
 
+The [state fire legislation transitions audit](STATE-FIRE-TRANSITIONS-2026-AUDIT.md) covers Delhi, Chandigarh, Madhya Pradesh and Assam. It indexes 205 provisions and amendment instructions, six schedule entries and 25 forms, with twenty-four findings and checks on commencement, certificates and statutory addresses. [Lean proofs](lean/IndiaStateFireTransitions2026.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
