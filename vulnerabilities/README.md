@@ -108,6 +108,8 @@ The [government savings claims audit](GOVERNMENT-SAVINGS-CLAIMS-AUDIT.md) checks
 
 The [postal service and claims audit](POSTAL-SERVICE-AND-CLAIMS-AUDIT.md) checks the Post Office Act, the amended compensation regulations and the published domestic, international and premium-service instructions. It adds twenty-one findings with [Lean proofs](lean/IndiaPostalServiceAndClaims.lean).
 
+The [land acquisition and rehabilitation audit](LAND-ACQUISITION-AND-REHABILITATION-AUDIT.md) checks the central Act and rules, the current judicial readings and enacted amendments in Assam, Haryana and Maharashtra. It adds twenty-two findings with [Lean proofs](lean/IndiaLandAcquisitionAndRehabilitation.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
