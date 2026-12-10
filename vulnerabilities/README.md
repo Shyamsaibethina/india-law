@@ -104,6 +104,8 @@ The [medical-products regulation audit](MEDICAL-PRODUCTS-REGULATION-AUDIT.md) ch
 
 The [bank nomination and deceased-claims audit](BANK-NOMINATION-AND-DECEASED-CLAIMS-AUDIT.md) checks the 2025 nomination changes, all seven current RBI bank-class directions and one bank's claims policy. It adds seventeen findings with [Lean proofs](lean/IndiaBankNominationAndDeceasedClaims.lean).
 
+The [government savings claims audit](GOVERNMENT-SAVINGS-CLAIMS-AUDIT.md) checks the separate small-savings rules, the 2026 Post Office Savings Bank manual and the current nomination and claim forms. It adds twenty-three findings with [Lean proofs](lean/IndiaGovernmentSavingsClaims.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
