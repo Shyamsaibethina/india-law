@@ -186,6 +186,8 @@ The [plastic waste and packaging audit](PLASTIC-PACKAGING-AUDIT.md) checks the U
 
 The [end-of-life vehicle audit](END-OF-LIFE-VEHICLES-AUDIT.md) compares environmental producer duties, facility registration, vehicle testing and related court records. It adds fifty-one findings and checks on steel targets, statutory addresses, certificate terms and the November 2026 amendment. [Lean proofs](lean/IndiaEndOfLifeVehicles.lean)
 
+The [waste-tyre, used-oil and non-ferrous scrap audit](TYRE-USED-OIL-AND-METAL-AUDIT.md) checks the Gazette amendment sequence, target schedules, signed return notices and related solid-waste rules. It adds fifty findings and checks, including a bilingual filing provision, conflicting minimum-content denominators and incorrect statutory references. [Lean proofs](lean/IndiaTyreUsedOilAndMetal.lean)
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
