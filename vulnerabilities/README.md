@@ -114,6 +114,8 @@ The [state land acquisition variants audit](STATE-LAND-ACQUISITION-VARIANTS-AUDI
 
 The [central public procurement and remedies audit](PUBLIC-PROCUREMENT-AND-REMEDIES-AUDIT.md) checks tender thresholds, overlapping purchase preferences, bidder review, and the 2026 wage, debarment and low-bid changes. It adds twenty-one findings with [Lean proofs](lean/IndiaPublicProcurementAndRemedies.lean).
 
+The [state procurement and tender appeals audit](STATE-PROCUREMENT-AND-TENDER-APPEALS-AUDIT.md) checks the appeal process, preference and exemption notices, and tender deadlines in Rajasthan, Assam, Tamil Nadu, Karnataka and Punjab. It adds twenty-seven findings with [Lean proofs](lean/IndiaStateProcurementAndTenderAppeals.lean).
+
 ## Findings
 
 ### Delhi Municipal Corporation Act, 1957, section 170(a)
