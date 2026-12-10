@@ -194,7 +194,9 @@ The [Karnataka services and governance audit](KARNATAKA-SERVICES-AND-GOVERNANCE-
 
 The [West Bengal land and profession-tax audit](WEST-BENGAL-LAND-AND-TAX-AUDIT.md) covers 439 catalogue PDFs and adds ten findings and checks, including the retained Factories Act reference, duplicate salary-band label, and Gazette citation error. [Lean proofs](lean/IndiaWestBengalLandAndTax.lean)
 
-The expanded audit comprises 97 documented passes with 2,509 findings and checks and 2,510 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The [social security scheme corrections audit](SOCIAL-SECURITY-SCHEME-CORRECTIONS-AUDIT.md) compares three EPFO schemes with their corrigenda and adds fifteen findings and checks, including a gap at the four-month damages boundary and a correction to the appointment of wage-compounding officers. It also indexes 1,453 candidate corrigenda across the pinned Gazette and regulator records. [Lean proofs](lean/IndiaSocialSecuritySchemeCorrections.lean)
+
+The expanded audit comprises 98 documented passes with 2,524 findings and checks and 2,525 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
