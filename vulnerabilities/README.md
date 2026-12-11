@@ -248,7 +248,9 @@ The saved-authorities review checks another 72 first-recital citations and 27 la
 
 The planning and land-transfer review checks another 94 first-recital citations and 51 later occurrences. Its nine findings and checks include Bargarh's eight-day gap between the appointed date and Gazette publication, the local deletion of delegation exceptions, and Meghalaya's deemed-sanction provision. [Audit](PLANNING-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaPlanningAuthorities.lean) · [Later-recital totals](data/planning-authority-later-citations/review-totals.csv)
 
-The expanded audit comprises 124 documented passes with 2,973 findings and checks and 2,974 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The local-authority review checks another 88 first-recital citations and 43 later occurrences. Its ten findings and checks include the rule year in Bengaluru's draft recovery forms, Goa's original Municipalities Act corrigendum and Telangana's reference to a former municipal Act in its panchayat coverage. [Audit](LOCAL-AUTHORITY-TRANSITIONS-AUDIT.md) · [Lean proofs](lean/IndiaLocalAuthorityTransitions.lean) · [Later-recital totals](data/local-authority-later-citations/review-totals.csv)
+
+The expanded audit comprises 125 documented passes with 2,983 findings and checks and 2,984 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
