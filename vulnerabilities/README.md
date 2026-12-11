@@ -202,7 +202,9 @@ The [state Gazette authority audit](STATE-GAZETTE-AUTHORITY-AUDIT.md) resolves 1
 
 The [central Gazette authority audit](CENTRAL-GAZETTE-AUTHORITY-AUDIT.md) resolves 1,457 previously unindexed recital citations across four central Acts. Its 19 findings and checks include two wrong Act years in the Central Empowered Committee notices, an appointment date discrepancy, and different actors named in the Bureau of Indian Standards Act and the recruitment recitals. [Lean proofs](lean/IndiaCentralGazetteAuthorities.lean)
 
-The expanded audit comprises 101 documented passes with 2,579 findings and checks and 2,580 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The [income-tax authority and transition audit](INCOME-TAX-AUTHORITY-TRANSITION-AUDIT.md) resolves 545 previously unindexed Gazette citations and traces the 1961 Act savings and December 2026 residence-verification rules. The 17 findings and checks include a repeated missing connector in the savings wording and a cross-reference that leaves two legacy residence locators without literal destinations. [Lean proofs](lean/IndiaIncomeTaxAuthorityTransition.lean)
+
+The expanded audit comprises 102 documented passes with 2,596 findings and checks and 2,597 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
