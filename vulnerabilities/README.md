@@ -242,7 +242,9 @@ The territorial-powers review checks another 120 first-recital citations and 49 
 
 The recodification review checks another 96 first-recital citations and 109 later occurrences. Its eight findings and checks include Haryana's revised probate clause and the distinction between District Judges and District Delegates, railway notices that cite different Acts for the same inserted clause, and the Tamil Nadu edition of the tolls provision. [Audit](RECODIFICATION-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaRecodificationAuthorities.lean) · [Later-recital totals](data/recodification-later-citations/review-totals.csv)
 
-The expanded audit comprises 121 documented passes with 2,942 findings and checks and 2,943 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The fiscal-authority review checks another 80 first-recital citations and 61 later occurrences. Its eleven findings and checks include Karnataka's profession-tax cutoff and superseded hospital-document reference, the distinct publication and legislative laying provisions for corporation bye-laws, and the scope of Odisha's tax repeals. [Audit](FISCAL-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaFiscalAuthorities.lean) · [Later-recital totals](data/fiscal-later-citations/review-totals.csv)
+
+The expanded audit comprises 122 documented passes with 2,953 findings and checks and 2,954 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
