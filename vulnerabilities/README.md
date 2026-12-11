@@ -222,7 +222,9 @@ The Tamil Nadu planning and Panchayat audit traces 494 previously unindexed Gaze
 
 The Gazette authority review across central and state Acts traces 1,899 previously unindexed citations across 13 Acts. Its 25 findings and checks include the mining penalty factors misreference, the nursing correction that introduced a new Act-number error, and the Punjab municipal recruitment subsection mismatch. [Audit](GAZETTE-AUTHORITY-COHORTS-AUDIT.md) · [Lean proofs](lean/IndiaGazetteAuthorityCohorts.lean) · [Citation ledger](data/expanded-gazette-authority/authority-resolutions.csv)
 
-The expanded audit comprises 111 documented passes with 2,776 findings and checks and 2,777 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The expanded Gazette recital review finds 16,456 citation occurrences outside the first-recital scan. It traces 6,672 of these to checked Act addresses and reviews another 810 rows from the original queue. Its 29 findings and checks include two Dindigul notices citing subsection 32(74), a Chhattisgarh notice citing an omitted section, and errors in insurance legislation and consolidation. [Audit](GAZETTE-RECITAL-COVERAGE-AUDIT.md) · [Lean proofs](lean/IndiaAdditionalGazetteRecitals.lean) · [Later-recital evidence](data/later-gazette-recitals/structural-dispositions.csv)
+
+The expanded audit comprises 112 documented passes with 2,805 findings and checks and 2,806 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 

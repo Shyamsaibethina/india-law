@@ -67,6 +67,12 @@ DIRECT = re.compile(SECTION + END_SECTION + TITLE, re.I)
 LEAD = re.compile(r"\b(?:in exercise of (?:the )?powers? conferred|in exercise of (?:the )?powers? vested)\b", re.I)
 SUB = re.compile(r"sub[- ]?section\s*\(\s*([0-9]+[a-z]?)\s*\)\s*,?\s*of\s*$", re.I)
 HISTORY = re.compile(r"\b(?:repeal(?:ed)?|savings?|anything done|pending|immediately before|as it stood|deemed to have|prior to|before the commencement)\b", re.I)
+AUTHORITY_GLOBS = (
+    "regulators/**/*.md", "central/gazette/**/*.md", "states/*/gazette/**/*.md", "union-territories/*/gazette/**/*.md",
+)
+AUTHORITY_CANDIDATES = {
+    "section_absent_in_snapshot", "subsection_label_not_found_in_snapshot", "omission_marker_in_snapshot",
+}
 
 
 def normalized(title):
@@ -87,16 +93,50 @@ def write_csv(dest, header, rows):
         writer.writerows(rows)
 
 
-def main(root, out):
-    out.mkdir(parents=True, exist_ok=True)
-    counts = Counter()
+def central_titles(root):
     titles = defaultdict(set)
-    central = root / "central/acts"
-    for md in sorted(central.glob("*/README.md")):
+    for md in sorted((root / "central/acts").glob("*/README.md")):
         first = md.open(encoding="utf-8").readline().strip("# \n")
         title = re.match(r"(.+?(?:Act|Code|Sanhita|Adhiniyam))[, ]+\s*((?:18|19|20)\d\d)\b", first, re.I)
         if title:
             titles[(normalized(title[1]), title[2])].add(md.parent)
+    return titles
+
+
+def authority_recital(body, lead):
+    return re.split(r"[;!?]|\.(?:\s|$)|\bhereby\b", body[lead.end():lead.end() + 550], maxsplit=1, flags=re.I)[0]
+
+
+def authority_address(root, titles, testable, recital, match):
+    section, compact, title, year = match.groups()
+    dirs = titles.get((normalized(title), year), set())
+    before = SUB.search(recital[:match.start()])
+    short = re.match(r"\(\s*([0-9]+[a-z]?)\s*\)", compact, re.I)
+    para = short[1] if short else before[1] if before else ""
+    if len(dirs) != 1:
+        return para, "", "parent_outside_index"
+    act = next(iter(dirs))
+    n, suffix = re.fullmatch(r"(\d+)([a-z]*)", section.lower()).groups()
+    if act not in testable:
+        testable[act] = {p.stem.removeprefix("sec-").replace("-", "").lstrip("0"): p for p in sorted(act.glob("sec-*.md"))}
+    p = testable[act].get(str(int(n)) + suffix)
+    target = (p or act).relative_to(root).as_posix()
+    if p is None:
+        return para, target, "section_absent_in_snapshot"
+    text = stripped(p.read_text(encoding="utf-8"))
+    if re.match(r"^(?:\d+[a-z]?\s*[.\-—:]\s*){0,2}(?:\d*\[)?\s*[\[(]?(?:repealed|omitted)\b", text, re.I):
+        return para, target, "omission_marker_in_snapshot"
+    if para and not re.search(r"\(\s*" + re.escape(para) + r"\s*\)", text, re.I):
+        return para, target, "subsection_label_not_found_in_snapshot"
+    state = "section_present_subsection_marker_present" if para else "section_present"
+    return para, target, state
+
+
+def main(root, out):
+    out.mkdir(parents=True, exist_ok=True)
+    counts = Counter()
+    central = root / "central/acts"
+    titles = central_titles(root)
     counts["central_parent_titles_indexed"] = sum(len(dirs) == 1 for dirs in titles.values())
     testable = {}
     reg = []
@@ -129,7 +169,7 @@ def main(root, out):
                     cross.append((path.relative_to(root).as_posix(), m.start(), m[0], target[1] if target else "", repeal, bool(HISTORY.search(nearby)), nearby))
 
     authority = []
-    for glob in ("regulators/**/*.md", "central/gazette/**/*.md", "states/*/gazette/**/*.md", "union-territories/*/gazette/**/*.md"):
+    for glob in AUTHORITY_GLOBS:
         for path in sorted(root.glob(glob)):
             rel = path.relative_to(root).as_posix()
             counts["authority_files_" + rel.split("/")[0]] += 1
@@ -141,35 +181,12 @@ def main(root, out):
                 continue
             counts["files_with_power_formula"] += 1
             # Only the first recital, bounded to the authority phrase and before the operative wording.
-            recital = re.split(r"[;!?]|\.(?:\s|$)|\bhereby\b", body[lead.end():lead.end() + 550], maxsplit=1, flags=re.I)[0]
+            recital = authority_recital(body, lead)
             matches = list(DIRECT.finditer(recital))
             if matches:
                 counts["files_with_direct_authority_citation"] += 1
             for match in matches:
-                section, compact, title, year = match.groups()
-                dirs = titles.get((normalized(title), year), set())
-                before = SUB.search(recital[:match.start()])
-                short = re.match(r"\(\s*([0-9]+[a-z]?)\s*\)", compact, re.I)
-                para = short[1] if short else before[1] if before else ""
-                state = "parent_outside_index"
-                target = ""
-                if len(dirs) == 1:
-                    act = next(iter(dirs))
-                    n, suffix = re.fullmatch(r"(\d+)([a-z]*)", section.lower()).groups()
-                    if act not in testable:
-                        testable[act] = {p.stem.removeprefix("sec-").replace("-", "").lstrip("0"): p for p in sorted(act.glob("sec-*.md"))}
-                    p = testable[act].get(str(int(n)) + suffix)
-                    target = (p or act).relative_to(root).as_posix()
-                    if p is None:
-                        state = "section_absent_in_snapshot"
-                    else:
-                        text = stripped(p.read_text(encoding="utf-8"))
-                        if re.match(r"^(?:\d+[a-z]?\s*[.\-—:]\s*){0,2}(?:\d*\[)?\s*[\[(]?(?:repealed|omitted)\b", text, re.I):
-                            state = "omission_marker_in_snapshot"
-                        elif para and not re.search(r"\(\s*" + re.escape(para) + r"\s*\)", text, re.I):
-                            state = "subsection_label_not_found_in_snapshot"
-                        else:
-                            state = "section_present_subsection_marker_present" if para else "section_present"
+                para, target, state = authority_address(root, titles, testable, recital, match)
                 counts[state] += 1
                 authority.append((rel, match[0], para, target, state, recital.strip()))
     counts["cross_matches"] = len(cross)
@@ -180,8 +197,7 @@ def main(root, out):
     write_csv(out / "cross_act.csv", ["source", "body_offset", "citation", "section", "repeal_evidence_under_central_acts", "historical_word_nearby", "context"], cross)
     header = ["source", "citation", "cited_subsection", "target", "snapshot_result", "recital"]
     write_csv(out / "authority.csv", header, authority)
-    concerns = {"section_absent_in_snapshot", "subsection_label_not_found_in_snapshot", "omission_marker_in_snapshot"}
-    write_csv(out / "authority_flags.csv", header, (r for r in authority if r[4] in concerns))
+    write_csv(out / "authority_flags.csv", header, (r for r in authority if r[4] in AUTHORITY_CANDIDATES))
     (out / "scope.json").write_text(json.dumps(dict(sorted(counts.items())), indent=2) + "\n")
 
 
