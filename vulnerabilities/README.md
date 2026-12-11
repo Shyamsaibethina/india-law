@@ -218,7 +218,9 @@ The Karnataka land authority audit checks 412 previously unindexed citations acr
 
 The securities and IFSC authority audit checks 346 previously unindexed citations across three Acts. Its 21 findings and checks include the obsolete SEBI appeal locator, incorrect intermediary-regulation year and duplicate English numbering in the IFSCA market-abuse Gazette. [Audit](SECURITIES-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaSecuritiesAuthorities.lean)
 
-The expanded audit comprises 109 documented passes with 2,738 findings and checks and 2,739 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The Tamil Nadu planning and Panchayat audit traces 494 previously unindexed Gazette citations across four Acts. Its 13 findings and checks include the missing channel-buffer boundary, three printed Act-number errors and the wrong notice reference in the CAG compilation. [Audit](TAMIL-NADU-PLANNING-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaTamilNaduPlanningAuthorities.lean) · [Citation ledger](data/tamil-nadu-planning-authority/authority-resolutions.csv)
+
+The expanded audit comprises 110 documented passes with 2,751 findings and checks and 2,752 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
