@@ -238,7 +238,9 @@ The State-edition review checks another 271 first-recital citations and 179 late
 
 The source-variant review checks another 176 first-recital citations and 104 later occurrences. Its six findings and checks cover Tamil Nadu's building-rules publications and their reference to section 236, Karnataka's use of the former mining Act title, and the Boilers Act and rural-employment transitions. [Audit](SOURCE-VARIANT-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaSourceVariantAuthorities.lean) · [Later-recital totals](data/source-variant-later-citations/review-totals.csv)
 
-The expanded audit comprises 119 documented passes with 2,927 findings and checks and 2,928 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The territorial-powers review checks another 120 first-recital citations and 49 later occurrences. Its seven findings and checks include Haryana's industrial enforcement stay, two property-tax notices that mix municipal Act identifiers, and the geographic scope of Odisha's planning-law transition. It also links thirteen further citation occurrences to existing Karnataka findings. [Audit](TERRITORIAL-POWERS-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaTerritorialPowers.lean) · [Later-recital totals](data/territorial-powers-later-citations/review-totals.csv)
+
+The expanded audit comprises 120 documented passes with 2,934 findings and checks and 2,935 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
