@@ -244,7 +244,9 @@ The recodification review checks another 96 first-recital citations and 109 late
 
 The fiscal-authority review checks another 80 first-recital citations and 61 later occurrences. Its eleven findings and checks include Karnataka's profession-tax cutoff and superseded hospital-document reference, the distinct publication and legislative laying provisions for corporation bye-laws, and the scope of Odisha's tax repeals. [Audit](FISCAL-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaFiscalAuthorities.lean) · [Later-recital totals](data/fiscal-later-citations/review-totals.csv)
 
-The expanded audit comprises 122 documented passes with 2,953 findings and checks and 2,954 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The saved-authorities review checks another 72 first-recital citations and 27 later occurrences. Its eleven findings and checks include the timing of the dental staff transition, Haryana's saved electricity-law framework, and an earlier corporate auditor citation in the Water Act. [Audit](SAVED-AUTHORITIES-AUDIT.md) · [Lean proofs](lean/IndiaSavedAuthorities.lean) · [Later-recital totals](data/saved-authority-later-citations/review-totals.csv)
+
+The expanded audit comprises 123 documented passes with 2,964 findings and checks and 2,965 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
