@@ -216,7 +216,9 @@ The election-law authority audit checks 403 previously unindexed citations acros
 
 The Karnataka land authority audit checks 412 previously unindexed citations across four Acts. Its 20 findings and checks include an advertised objection period that had yet to expire, a reference to omitted section 95(5), and different delegation wording in the English and Kannada texts. [Audit](KARNATAKA-LAND-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaKarnatakaLandAuthorities.lean)
 
-The expanded audit comprises 108 documented passes with 2,717 findings and checks and 2,718 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The securities and IFSC authority audit checks 346 previously unindexed citations across three Acts. Its 21 findings and checks include the obsolete SEBI appeal locator, incorrect intermediary-regulation year and duplicate English numbering in the IFSCA market-abuse Gazette. [Audit](SECURITIES-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaSecuritiesAuthorities.lean)
+
+The expanded audit comprises 109 documented passes with 2,738 findings and checks and 2,739 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
