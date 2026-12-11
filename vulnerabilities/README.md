@@ -220,7 +220,9 @@ The securities and IFSC authority audit checks 346 previously unindexed citation
 
 The Tamil Nadu planning and Panchayat audit traces 494 previously unindexed Gazette citations across four Acts. Its 13 findings and checks include the missing channel-buffer boundary, three printed Act-number errors and the wrong notice reference in the CAG compilation. [Audit](TAMIL-NADU-PLANNING-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaTamilNaduPlanningAuthorities.lean) · [Citation ledger](data/tamil-nadu-planning-authority/authority-resolutions.csv)
 
-The expanded audit comprises 110 documented passes with 2,751 findings and checks and 2,752 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The Gazette authority review across central and state Acts traces 1,899 previously unindexed citations across 13 Acts. Its 25 findings and checks include the mining penalty factors misreference, the nursing correction that introduced a new Act-number error, and the Punjab municipal recruitment subsection mismatch. [Audit](GAZETTE-AUTHORITY-COHORTS-AUDIT.md) · [Lean proofs](lean/IndiaGazetteAuthorityCohorts.lean) · [Citation ledger](data/expanded-gazette-authority/authority-resolutions.csv)
+
+The expanded audit comprises 111 documented passes with 2,776 findings and checks and 2,777 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
