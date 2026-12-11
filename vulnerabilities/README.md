@@ -210,7 +210,9 @@ The [legacy labour Act authority audit](LEGACY-LABOUR-AUTHORITY-AUDIT.md) review
 
 The State GST authority audit checks 1,467 previously unindexed citations across 20 State and territory Act families. Its 22 findings and checks trace misnumbered Act citations, a waiver notice dated after its ordinary deadline, and the separate Karnataka rule amendments and December corrections. [Audit](STATE-GST-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaStateGstAuthorities.lean)
 
-The expanded audit comprises 105 documented passes with 2,658 findings and checks and 2,659 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The TRAI and telecommunications authority audit checks 417 previously unindexed citations across five Acts. Its 19 findings and checks include incorrect references to the 2000 TRAI amendment, a filing provision still cited after replacement, the placement of a future tribunal amendment and the Digital Bharat Nidhi transition. [Audit](TRAI-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaTraiAuthorities.lean)
+
+The expanded audit comprises 106 documented passes with 2,677 findings and checks and 2,678 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
