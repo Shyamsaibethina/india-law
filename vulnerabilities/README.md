@@ -234,7 +234,9 @@ The amendment and Gazette review checks another 532 first-recital citations and 
 
 The statutory-transition citation review checks another 427 first-recital citations and 303 later occurrences. Its 14 findings and checks include an invalid registration date and Act number in an Assam notice, Tamil Nadu's Special Judicial Magistrate appointments across the criminal procedure transition, a September 2026 citation to the former Provident Funds Act, and four corrections from original Gazette images. [Audit](STATUTORY-TRANSITION-CITATIONS-AUDIT.md) · [Lean proofs](lean/IndiaStatutoryTransitionCitations.lean) · [Later-recital totals](data/statutory-transition-later-citations/review-totals.csv)
 
-The expanded audit comprises 117 documented passes with 2,905 findings and checks and 2,906 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The State-edition review checks another 271 first-recital citations and 179 later occurrences. Its 16 findings and checks include a retained Goa rulemaking cross-reference, an incorrect Goa amendment attribution, Karnataka building bye-law recitals that cite a numbered fire subsection, and the separate territorial extensions of Haryana's Act to Delhi and Chandigarh. [Audit](STATE-EDITION-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaStateEditionAuthorities.lean) · [Later-recital totals](data/state-edition-later-citations/review-totals.csv)
+
+The expanded audit comprises 118 documented passes with 2,921 findings and checks and 2,922 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
