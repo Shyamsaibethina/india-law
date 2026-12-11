@@ -228,7 +228,9 @@ The subsequent Gazette authority review traces another 225 first-recital citatio
 
 The next pass checks another 512 first-recital citations and 637 later occurrences against Act and Gazette PDFs. The India Code catalogue locates 2,023 more first-recital citations and 698 later occurrences in the captured editions. The 28 new findings and checks include a wrong provision in the disability Act, different English and Marathi locators in eleven election notices, and a Goa registration-evidence cross-reference to the appeals subsection. [Audit](INDIA-CODE-GAZETTE-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaRegistryGazetteAuthorities.lean) · [Catalogue lookup totals](data/india-code-gazette-locators/lookup-totals.csv)
 
-The expanded audit comprises 114 documented passes with 2,861 findings and checks and 2,862 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The high-volume Gazette review checks another 1,022 first-recital citations and 697 later occurrences. Its 13 findings and checks include three cross-reference problems in Karnataka's depositor-protection amendment, obsolete short-title wording in two AIIMS notices, and shifted section numbers in an India Code PDF. [Audit](PENDING-GAZETTE-COHORTS-AUDIT.md) · [Lean proofs](lean/IndiaPendingGazetteCohorts.lean) · [Later-recital totals](data/pending-later-gazette-cohorts/review-totals.csv)
+
+The expanded audit comprises 115 documented passes with 2,874 findings and checks and 2,875 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
