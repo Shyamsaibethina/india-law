@@ -232,7 +232,9 @@ The high-volume Gazette review checks another 1,022 first-recital citations and 
 
 The amendment and Gazette review checks another 532 first-recital citations and 319 later occurrences. Its 17 findings and checks include an incorrect Act year in five Karnataka recitals, Goa's printed eco-sensitive-land proviso, the timing of a Telangana adaptation order, and four Finance Act corrections. [Audit](AMENDMENT-GAZETTE-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaAmendmentGazetteAuthorities.lean) · [Later-recital totals](data/amendment-later-gazette-authorities/review-totals.csv)
 
-The expanded audit comprises 116 documented passes with 2,891 findings and checks and 2,892 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The statutory-transition citation review checks another 427 first-recital citations and 303 later occurrences. Its 14 findings and checks include an invalid registration date and Act number in an Assam notice, Tamil Nadu's Special Judicial Magistrate appointments across the criminal procedure transition, a September 2026 citation to the former Provident Funds Act, and four corrections from original Gazette images. [Audit](STATUTORY-TRANSITION-CITATIONS-AUDIT.md) · [Lean proofs](lean/IndiaStatutoryTransitionCitations.lean) · [Later-recital totals](data/statutory-transition-later-citations/review-totals.csv)
+
+The expanded audit comprises 117 documented passes with 2,905 findings and checks and 2,906 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
