@@ -236,7 +236,9 @@ The statutory-transition citation review checks another 427 first-recital citati
 
 The State-edition review checks another 271 first-recital citations and 179 later occurrences. Its 16 findings and checks include a retained Goa rulemaking cross-reference, an incorrect Goa amendment attribution, Karnataka building bye-law recitals that cite a numbered fire subsection, and the separate territorial extensions of Haryana's Act to Delhi and Chandigarh. [Audit](STATE-EDITION-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaStateEditionAuthorities.lean) · [Later-recital totals](data/state-edition-later-citations/review-totals.csv)
 
-The expanded audit comprises 118 documented passes with 2,921 findings and checks and 2,922 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The source-variant review checks another 176 first-recital citations and 104 later occurrences. Its six findings and checks cover Tamil Nadu's building-rules publications and their reference to section 236, Karnataka's use of the former mining Act title, and the Boilers Act and rural-employment transitions. [Audit](SOURCE-VARIANT-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaSourceVariantAuthorities.lean) · [Later-recital totals](data/source-variant-later-citations/review-totals.csv)
+
+The expanded audit comprises 119 documented passes with 2,927 findings and checks and 2,928 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
