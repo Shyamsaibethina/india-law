@@ -224,7 +224,9 @@ The Gazette authority review across central and state Acts traces 1,899 previous
 
 The expanded Gazette recital review finds 16,456 citation occurrences outside the first-recital scan. It traces 6,672 of these to checked Act addresses and reviews another 810 rows from the original queue. Its 29 findings and checks include two Dindigul notices citing subsection 32(74), a Chhattisgarh notice citing an omitted section, and errors in insurance legislation and consolidation. [Audit](GAZETTE-RECITAL-COVERAGE-AUDIT.md) · [Lean proofs](lean/IndiaAdditionalGazetteRecitals.lean) · [Later-recital evidence](data/later-gazette-recitals/structural-dispositions.csv)
 
-The expanded audit comprises 112 documented passes with 2,805 findings and checks and 2,806 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The subsequent Gazette authority review traces another 225 first-recital citations and 3,713 later occurrences across 20 Acts. Its 28 findings and checks include conflicting Assam co-operative appeal provisions, different deemed dates in the two languages of an SEZ notice, and inconsistent references in civil-court and lottery notices. [Audit](TWO-QUEUE-GAZETTE-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaTwoQueueGazetteAuthorities.lean) · [Later citation counts](data/two-queue-later-gazette-authority/review-totals.csv)
+
+The expanded audit comprises 113 documented passes with 2,833 findings and checks and 2,834 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
