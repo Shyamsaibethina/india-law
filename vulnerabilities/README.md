@@ -208,7 +208,9 @@ The [Motor Vehicles Act authority audit](MOTOR-VEHICLES-AUTHORITY-AUDIT.md) reso
 
 The [legacy labour Act authority audit](LEGACY-LABOUR-AUTHORITY-AUDIT.md) reviews 745 previously unindexed citations across 15 Acts and 64 Gazette originals from the transition period. Its 20 findings and checks document repeated obsolete Haryana night-work references, duplicate publication dates tied to operative triggers, and stale cross-references in the Code on Wages. [Lean proofs](lean/IndiaLegacyLabourAuthorities.lean)
 
-The expanded audit comprises 104 documented passes with 2,636 findings and checks and 2,637 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The State GST authority audit checks 1,467 previously unindexed citations across 20 State and territory Act families. Its 22 findings and checks trace misnumbered Act citations, a waiver notice dated after its ordinary deadline, and the separate Karnataka rule amendments and December corrections. [Audit](STATE-GST-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaStateGstAuthorities.lean)
+
+The expanded audit comprises 105 documented passes with 2,658 findings and checks and 2,659 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
