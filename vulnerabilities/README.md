@@ -214,7 +214,9 @@ The TRAI and telecommunications authority audit checks 417 previously unindexed 
 
 The election-law authority audit checks 403 previously unindexed citations across eight Acts. Its 20 findings and checks include absent subsection references in returning-officer notices, historical numbering changes, and two cross-reference defects in the 2022 electoral registration forms and rules. [Audit](ELECTION-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaElectionAuthorities.lean)
 
-The expanded audit comprises 107 documented passes with 2,697 findings and checks and 2,698 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The Karnataka land authority audit checks 412 previously unindexed citations across four Acts. Its 20 findings and checks include an advertised objection period that had yet to expire, a reference to omitted section 95(5), and different delegation wording in the English and Kannada texts. [Audit](KARNATAKA-LAND-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaKarnatakaLandAuthorities.lean)
+
+The expanded audit comprises 108 documented passes with 2,717 findings and checks and 2,718 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
