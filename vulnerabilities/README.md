@@ -230,7 +230,9 @@ The next pass checks another 512 first-recital citations and 637 later occurrenc
 
 The high-volume Gazette review checks another 1,022 first-recital citations and 697 later occurrences. Its 13 findings and checks include three cross-reference problems in Karnataka's depositor-protection amendment, obsolete short-title wording in two AIIMS notices, and shifted section numbers in an India Code PDF. [Audit](PENDING-GAZETTE-COHORTS-AUDIT.md) · [Lean proofs](lean/IndiaPendingGazetteCohorts.lean) · [Later-recital totals](data/pending-later-gazette-cohorts/review-totals.csv)
 
-The expanded audit comprises 115 documented passes with 2,874 findings and checks and 2,875 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The amendment and Gazette review checks another 532 first-recital citations and 319 later occurrences. Its 17 findings and checks include an incorrect Act year in five Karnataka recitals, Goa's printed eco-sensitive-land proviso, the timing of a Telangana adaptation order, and four Finance Act corrections. [Audit](AMENDMENT-GAZETTE-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaAmendmentGazetteAuthorities.lean) · [Later-recital totals](data/amendment-later-gazette-authorities/review-totals.csv)
+
+The expanded audit comprises 116 documented passes with 2,891 findings and checks and 2,892 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
