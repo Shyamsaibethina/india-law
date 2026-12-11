@@ -212,7 +212,9 @@ The State GST authority audit checks 1,467 previously unindexed citations across
 
 The TRAI and telecommunications authority audit checks 417 previously unindexed citations across five Acts. Its 19 findings and checks include incorrect references to the 2000 TRAI amendment, a filing provision still cited after replacement, the placement of a future tribunal amendment and the Digital Bharat Nidhi transition. [Audit](TRAI-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaTraiAuthorities.lean)
 
-The expanded audit comprises 106 documented passes with 2,677 findings and checks and 2,678 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The election-law authority audit checks 403 previously unindexed citations across eight Acts. Its 20 findings and checks include absent subsection references in returning-officer notices, historical numbering changes, and two cross-reference defects in the 2022 electoral registration forms and rules. [Audit](ELECTION-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaElectionAuthorities.lean)
+
+The expanded audit comprises 107 documented passes with 2,697 findings and checks and 2,698 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
