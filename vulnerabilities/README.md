@@ -226,7 +226,9 @@ The expanded Gazette recital review finds 16,456 citation occurrences outside th
 
 The subsequent Gazette authority review traces another 225 first-recital citations and 3,713 later occurrences across 20 Acts. Its 28 findings and checks include conflicting Assam co-operative appeal provisions, different deemed dates in the two languages of an SEZ notice, and inconsistent references in civil-court and lottery notices. [Audit](TWO-QUEUE-GAZETTE-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaTwoQueueGazetteAuthorities.lean) · [Later citation counts](data/two-queue-later-gazette-authority/review-totals.csv)
 
-The expanded audit comprises 113 documented passes with 2,833 findings and checks and 2,834 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The next pass checks another 512 first-recital citations and 637 later occurrences against Act and Gazette PDFs. The India Code catalogue locates 2,023 more first-recital citations and 698 later occurrences in the captured editions. The 28 new findings and checks include a wrong provision in the disability Act, different English and Marathi locators in eleven election notices, and a Goa registration-evidence cross-reference to the appeals subsection. [Audit](INDIA-CODE-GAZETTE-AUTHORITY-AUDIT.md) · [Lean proofs](lean/IndiaRegistryGazetteAuthorities.lean) · [Catalogue lookup totals](data/india-code-gazette-locators/lookup-totals.csv)
+
+The expanded audit comprises 114 documented passes with 2,861 findings and checks and 2,862 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
