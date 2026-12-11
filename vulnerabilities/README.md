@@ -204,7 +204,9 @@ The [central Gazette authority audit](CENTRAL-GAZETTE-AUTHORITY-AUDIT.md) resolv
 
 The [income-tax authority and transition audit](INCOME-TAX-AUTHORITY-TRANSITION-AUDIT.md) resolves 545 previously unindexed Gazette citations and traces the 1961 Act savings and December 2026 residence-verification rules. The 17 findings and checks include a repeated missing connector in the savings wording and a cross-reference that leaves two legacy residence locators without literal destinations. [Lean proofs](lean/IndiaIncomeTaxAuthorityTransition.lean)
 
-The expanded audit comprises 102 documented passes with 2,596 findings and checks and 2,597 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The [Motor Vehicles Act authority audit](MOTOR-VEHICLES-AUTHORITY-AUDIT.md) resolves 438 previously unindexed Gazette citations. Its 20 findings and checks cover stale fare locators, the fine and composition amounts in a Delhi highway notice, the shortened compounding list, and the electronic enforcement rules. [Lean proofs](lean/IndiaMotorVehiclesAuthority.lean)
+
+The expanded audit comprises 103 documented passes with 2,616 findings and checks and 2,617 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
