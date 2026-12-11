@@ -206,7 +206,9 @@ The [income-tax authority and transition audit](INCOME-TAX-AUTHORITY-TRANSITION-
 
 The [Motor Vehicles Act authority audit](MOTOR-VEHICLES-AUTHORITY-AUDIT.md) resolves 438 previously unindexed Gazette citations. Its 20 findings and checks cover stale fare locators, the fine and composition amounts in a Delhi highway notice, the shortened compounding list, and the electronic enforcement rules. [Lean proofs](lean/IndiaMotorVehiclesAuthority.lean)
 
-The expanded audit comprises 103 documented passes with 2,616 findings and checks and 2,617 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
+The [legacy labour Act authority audit](LEGACY-LABOUR-AUTHORITY-AUDIT.md) reviews 745 previously unindexed citations across 15 Acts and 64 Gazette originals from the transition period. Its 20 findings and checks document repeated obsolete Haryana night-work references, duplicate publication dates tied to operative triggers, and stale cross-references in the Code on Wages. [Lean proofs](lean/IndiaLegacyLabourAuthorities.lean)
+
+The expanded audit comprises 104 documented passes with 2,636 findings and checks and 2,637 Lean theorems. Coverage is bounded by the pinned corpus, external inventories and selected official publications identified in each report. The raw detector counts include candidates that require further source review. [Expanded coverage](EXPANDED-AUDIT.md) · [Further state coverage](FURTHER-STATE-AUDIT.md)
 
 ## Findings
 
